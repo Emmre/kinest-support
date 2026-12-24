@@ -19,3 +19,7 @@ See [SEO_AND_GEO.md](SEO_AND_GEO.md) for maintenance, indexing and post-deployme
 Run `python3 -m http.server 8000` from the repository root and open http://localhost:8000/. Run `python3 scripts/check_site.py` for offline metadata, links, schema and sitemap validation.
 
 Copyright © 2026 Emre Saraç.
+
+## Release version
+
+Edit the single source `release.json` on each release. Run `python3 scripts/sync_release.py` to regenerate static version values in the HTML, JSON-LD and llms.txt, then `python3 scripts/check_site.py` to reject stale release metadata before committing. Review feature descriptions and screenshots separately; the release version does not imply any feature was added unless verified.
