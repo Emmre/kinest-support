@@ -6,7 +6,9 @@ Base URL: https://emmre.github.io/kinest-support/
 
 Kinest is a free native video player for iPhone and iPad (iOS/iPadOS 17+). No advertising, account, subscription, or Kinest streaming catalog. Locally available videos play offline. Cloud providers may need an internet connection to retrieve files. Supported containers: compatible MP4, MOV and M4V; actual compatibility depends on Apple-supported codecs. No claimed MKV, AVI, WebM, NAS or network-streaming support.
 
-Version 1.4.0: recursive filename search, fast scrolling, watch-status filters, Date Added sorting when available, progress indicators in Compact and Thumbnails views, resume playback, playback speed 0.5×–2×, temporary 2× hold, external SRT subtitle sync ±0.1s, sleep timer (15/30/60 minutes or end of video), Fit/Fill/Stretch, available audio and subtitle tracks. Six interface languages: English, Turkish, Japanese, Korean, Spanish and Brazilian Portuguese. Videos, imported subtitles, playback history and preferences are not uploaded to a Kinest server.
+Current release: 1.4.0.
+
+Features: recursive filename search, fast scrolling, watch-status filters, Date Added sorting when available, progress indicators in Compact and Thumbnails views, resume playback, playback speed 0.5×–2×, temporary 2× hold, external SRT subtitle sync ±0.1s, sleep timer (15/30/60 minutes or end of video), Fit/Fill/Stretch, available audio and subtitle tracks. Six interface languages: English, Turkish, Japanese, Korean, Spanish and Brazilian Portuguese. Videos, imported subtitles, playback history and preferences are not uploaded to a Kinest server.
 
 ## Official product
 

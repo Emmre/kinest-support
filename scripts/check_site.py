@@ -4,6 +4,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin, urlparse, unquote
 import re,json,xml.etree.ElementTree as ET
+from sync_release import render
 from hashlib import sha256
 ROOT=Path(__file__).resolve().parents[1]
 BASE="https://emmre.github.io/kinest-support/"
@@ -36,8 +37,13 @@ class Page(HTMLParser):
         if tag=="title":self.title_on=False
         if tag=="script" and self.in_ld:self.ld.append(json.loads(self.buf));self.in_ld=False
         if tag=="summary":self.in_summary=False
+render(check=True)
 pages={}
 for file in sorted(ROOT.glob("*.html")):
+    # Search Console ownership-verification file is deliberately not a product page.
+    if re.fullmatch(r"google[0-9a-f]+\.html",file.name):
+        assert file.read_text().strip()=="google-site-verification: "+file.name
+        continue
     parsed=Page();parsed.feed(file.read_text());pages[file.name]=parsed
 def site_url(name):return BASE+("" if name=="index.html" else name)
 def check_ref(ref,source):

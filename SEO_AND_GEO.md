@@ -49,3 +49,5 @@ For future releases, update the home, localized pages, affected guides, app meta
 ## Local verification (2026-12-24)
 
 All 15 HTML routes passed offline canonical, unique metadata, local link/anchor, JSON-LD, sitemap and reciprocal hreflang validation. Chrome local preview checked native FAQ expansion and guide navigation; all 15 pages rendered at 320px and 375px without horizontal overflow or detected failed images at 375px. Desktop homepage and SRT guide were visually reviewed. Six real app screenshots were resized to WebP (about 207 KB combined). The existing privacy policy is unchanged. Deployment and public indexing remain unverified until the branch is merged and Pages publishes.
+
+The current release version is centralized in `release.json`. Run `python3 scripts/sync_release.py` after changing it; `check_site.py` rejects stale metadata. Static output stays readable without JavaScript. The Google ownership verification file, when present, is intentionally excluded from the canonical sitemap and site-page audit.
