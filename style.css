@@ -746,17 +746,26 @@ body.landing .site-footer .container {
 .guide-link-card span { display:block; margin-top:8px; font-size:14px; }
 .guide-link-card h2 { font-size:22px; }
 a.guide-link-card:hover,.guide-link-card:focus-within { border-color:var(--accent); }
-.breadcrumbs { padding-top:28px; color:var(--muted); font-size:13px; overflow-wrap:anywhere; }
+.breadcrumbs { display:flex; flex-wrap:wrap; align-items:center; gap:6px; padding-top:22px; color:var(--muted); font-size:12px; line-height:1.5; overflow-wrap:anywhere; }
+.breadcrumbs a { color:var(--muted); text-decoration:none; }
+.breadcrumbs a:hover { color:var(--text); text-decoration:underline; }
+.breadcrumbs .breadcrumb-separator { color:#70839e; font-size:16px; line-height:1; }
+.breadcrumbs [aria-current=page] { color:var(--text); }
 .guide-title { padding-top:36px; }
 .guide-title h1,.localized-hero h1 { font-size:clamp(36px,5.6vw,58px); line-height:1.12; }
 .guide-detail-layout { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,290px); gap:24px; align-items:start; }
 .guide-figure { margin:0; padding:12px; border:1px solid var(--border); border-radius:22px; background:var(--surface); }
 .guide-figure img { width:100%; height:auto; display:block; border-radius:14px; }
 .guide-figure figcaption { color:var(--muted); font-size:13px; margin:10px 4px 2px; }
-.locale-nav { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
-.locale-nav a { text-decoration:none; background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:8px 14px; font-size:14px; }
-.locale-nav a[aria-current=page] { border-color:var(--accent); color:var(--text); }
-.language-section { padding-block:40px; }
+.locale-nav { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:0; }
+.locale-nav a { display:inline-flex; align-items:center; justify-content:center; min-height:36px; text-decoration:none; color:var(--muted); background:transparent; border:1px solid var(--border); border-radius:9px; padding:6px 12px; font-size:13px; font-weight:550; white-space:nowrap; }
+.locale-nav a:hover { border-color:var(--accent); color:var(--text); }
+.locale-nav a[aria-current=page] { border-color:#42638e; background:#16263d; color:#d5e5ff; }
+/* Compact language switcher, separated from the hero and closing CTA. */
+.language-selector { display:flex; align-items:center; justify-content:space-between; gap:16px 24px; padding:22px 0; border-bottom:1px solid var(--border); }
+.language-label { display:inline-flex; align-items:center; gap:9px; color:var(--muted); font-size:13px; font-weight:650; flex-shrink:0; }
+.language-label svg { color:var(--accent); }
+@media(max-width:720px) { .language-selector { align-items:flex-start; flex-direction:column; gap:13px; } .locale-nav { gap:8px; } .locale-nav a { min-height:40px; } }
 .localized-hero { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,290px); align-items:center; gap:38px; }
 .localized-hero .document-meta { margin-top:20px; }
 .localized-page .card h2 { font-size:22px; }
@@ -766,3 +775,38 @@ a.guide-link-card:hover,.guide-link-card:focus-within { border-color:var(--accen
   .localized-hero { gap:28px; }
   .localized-hero h1 { overflow-wrap:anywhere; }
 }
+
+/* A continuous, compact feature-to-guides flow on the landing page. */
+body.landing .features-detail { margin-top:0; padding-block:72px 24px; }
+body.landing .feature-mini { display:flex; flex-direction:column; align-items:flex-start; background:linear-gradient(145deg,#172333,#111b29); border-color:#2b394d; }
+body.landing .feature-mini p { margin-bottom:18px; }
+body.landing .feature-mini a { margin-top:auto; color:#94bdff; font-size:14px; font-weight:650; text-decoration:none; }
+body.landing .feature-mini a:hover { color:#fff; text-decoration:underline; }
+body.landing .guides-section { margin-top:0; padding-block:8px 48px; }
+.quick-start-panel { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.15fr); align-items:center; gap:28px; border:1px solid #2b394d; border-radius:20px; padding:30px; background:linear-gradient(130deg,#121e30,#101827); }
+body.landing .quick-start-copy .eyebrow { margin-bottom:10px; }
+body.landing .quick-start-copy h2 { font-size:clamp(25px,3vw,34px); margin:0 0 8px; }
+.quick-start-copy p:not(.eyebrow) { color:var(--muted); margin:0 0 14px; }
+.quick-all { color:#94bdff; font-size:14px; font-weight:650; text-decoration:none; }
+.quick-all:hover { color:#fff; text-decoration:underline; }
+.quick-start-links { display:grid; gap:10px; }
+.quick-guide { display:flex; align-items:center; justify-content:space-between; min-height:75px; gap:16px; padding:14px 18px; border:1px solid #2c3e56; border-radius:13px; background:#0e1826; text-decoration:none; }
+.quick-guide:hover { border-color:var(--accent); }
+.quick-guide span:first-child { display:grid; gap:4px; }
+.quick-guide small { color:#8fb9f8; font-size:10px; letter-spacing:.10em; font-weight:750; }
+.quick-guide strong { font-size:16px; line-height:1.3; }
+.quick-arrow { color:var(--accent); font-size:18px; }
+body.landing .faq { margin-top:0; padding-top:44px; }
+@media(max-width:720px) {
+  body.landing .features-detail { padding-block:48px 20px; }
+  body.landing .guides-section { padding-block:6px 26px; }
+  .quick-start-panel { grid-template-columns:1fr; gap:18px; padding:22px; }
+  body.landing .faq { padding-top:30px; }
+}
+
+/* Compact linked cards in related guides and support; guide-hub articles keep their descriptive layout. */
+a.guide-link-card { display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:72px; padding:18px 21px; background:linear-gradient(145deg,#172333,#111b29); }
+a.guide-link-card strong { font-size:16px; font-weight:650; line-height:1.35; }
+a.guide-link-card .related-arrow { display:inline-flex; align-items:center; justify-content:center; flex-shrink:0; margin:0; width:30px; height:30px; color:var(--accent); font-size:17px; border:1px solid #2c3e56; border-radius:9px; background:#111c2b; }
+a.guide-link-card:hover .related-arrow { color:var(--text); border-color:var(--accent); }
+@media(max-width:720px) { a.guide-link-card { min-height:64px; padding:15px 18px; } }

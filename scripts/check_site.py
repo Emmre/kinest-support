@@ -4,6 +4,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin, urlparse, unquote
 import re,json,xml.etree.ElementTree as ET
+from hashlib import sha256
 ROOT=Path(__file__).resolve().parents[1]
 BASE="https://emmre.github.io/kinest-support/"
 LANGS={"en":"","tr":"tr.html","ja":"ja.html","ko":"ko.html","es":"es.html","pt-BR":"pt-br.html","x-default":""}
@@ -51,7 +52,9 @@ titles=Counter()
 descs=Counter()
 links=0
 schema_count=0
+css_version=sha256((ROOT/"style.css").read_bytes()).hexdigest()[:12]
 for name,p in pages.items():
+    assert "style.css?v="+css_version in p.links,(name,"stylesheet cache key stale")
     assert p.h1==1,(name,p.h1);assert p.lang,(name,"no lang")
     assert p.title.strip() and p.meta.get("description"),(name,"no title or description")
     assert p.canon==[site_url(name)],(name,p.canon)
