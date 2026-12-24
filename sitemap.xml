@@ -1,7 +1,104 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://emmre.github.io/kinest-support/</loc></url>
-  <url><loc>https://emmre.github.io/kinest-support/guides.html</loc></url>
-  <url><loc>https://emmre.github.io/kinest-support/support.html</loc></url>
-  <url><loc>https://emmre.github.io/kinest-support/privacy.html</loc></url>
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://emmre.github.io/kinest-support/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emmre.github.io/kinest-support/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emmre.github.io/kinest-support/tr.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://emmre.github.io/kinest-support/ja.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://emmre.github.io/kinest-support/ko.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://emmre.github.io/kinest-support/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://emmre.github.io/kinest-support/pt-br.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emmre.github.io/kinest-support/" />
+  </url>
+  <url>
+    <loc>https://emmre.github.io/kinest-support/guides.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://emmre.github.io/kinest-support/support.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://emmre.github.io/kinest-support/privacy.html</loc>
+  </url>
+  <url>
+    <loc>https://emmre.github.io/kinest-support/ad-free-offline-video-player.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://emmre.github.io/kinest-support/local-video-files.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://emmre.github.io/kinest-support/srt-subtitles-sync.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://emmre.github.io/kinest-support/search-video-folders.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://emmre.github.io/kinest-support/resume-video-playback.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://emmre.github.io/kinest-support/playback-speed-sleep-timer.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://emmre.github.io/kinest-support/tr.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emmre.github.io/kinest-support/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emmre.github.io/kinest-support/tr.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://emmre.github.io/kinest-support/ja.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://emmre.github.io/kinest-support/ko.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://emmre.github.io/kinest-support/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://emmre.github.io/kinest-support/pt-br.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emmre.github.io/kinest-support/" />
+  </url>
+  <url>
+    <loc>https://emmre.github.io/kinest-support/ja.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emmre.github.io/kinest-support/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emmre.github.io/kinest-support/tr.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://emmre.github.io/kinest-support/ja.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://emmre.github.io/kinest-support/ko.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://emmre.github.io/kinest-support/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://emmre.github.io/kinest-support/pt-br.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emmre.github.io/kinest-support/" />
+  </url>
+  <url>
+    <loc>https://emmre.github.io/kinest-support/ko.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emmre.github.io/kinest-support/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emmre.github.io/kinest-support/tr.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://emmre.github.io/kinest-support/ja.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://emmre.github.io/kinest-support/ko.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://emmre.github.io/kinest-support/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://emmre.github.io/kinest-support/pt-br.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emmre.github.io/kinest-support/" />
+  </url>
+  <url>
+    <loc>https://emmre.github.io/kinest-support/es.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emmre.github.io/kinest-support/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emmre.github.io/kinest-support/tr.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://emmre.github.io/kinest-support/ja.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://emmre.github.io/kinest-support/ko.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://emmre.github.io/kinest-support/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://emmre.github.io/kinest-support/pt-br.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emmre.github.io/kinest-support/" />
+  </url>
+  <url>
+    <loc>https://emmre.github.io/kinest-support/pt-br.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emmre.github.io/kinest-support/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emmre.github.io/kinest-support/tr.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://emmre.github.io/kinest-support/ja.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://emmre.github.io/kinest-support/ko.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://emmre.github.io/kinest-support/es.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://emmre.github.io/kinest-support/pt-br.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emmre.github.io/kinest-support/" />
+  </url>
 </urlset>
