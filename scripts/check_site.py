@@ -6,7 +6,7 @@ from urllib.parse import urljoin, urlsplit, unquote
 import json
 import re
 import xml.etree.ElementTree as ET
-from build_site import ROOT, BASE, SITE, PAGES, LANG_ROUTES, LEGACY, RELEASE, build, fingerprint
+from build_site import ROOT, BASE, SITE, PAGES, LANG_ROUTES, LEGACY, RELEASE, COMPARISONS, COMPARISON_ARTICLES, build, fingerprint
 
 
 class Page(HTMLParser):
@@ -127,6 +127,17 @@ def check():
             if node["@type"]=="MobileApplication":
                 assert node["softwareVersion"]==RELEASE and node["offers"]["price"]==0
                 assert node["sameAs"]=="https://apps.apple.com/app/id6828201465"
+        if info["kind"]=="comparison":
+            assert page.counts["table"]==1 and page.counts["caption"]==1,(name,"comparison table")
+            assert all(len(row)==len(info["columns"])+1 for row in info["rows"]),(name,"matrix width")
+            citations=[COMPARISONS["sources"][key]["url"] for key in info["sources"]]
+            assert set(citations).issubset(page.links),(name,"visible sources")
+            articles=[node for node in graph if node["@type"]=="Article"]
+            assert len(articles)==1 and articles[0]["citation"]==citations,(name,"article citations")
+            assert articles[0]["datePublished"]<=articles[0]["dateModified"],name
+            assert any(node["@type"]=="BreadcrumbList" and len(node["itemListElement"])==3 for node in graph),name
+        if info["kind"]=="comparisons":
+            assert all(BASE+"/"+p["route"] in page.links for p in COMPARISON_ARTICLES.values()),name
         if info["kind"]=="support":
             assert len(page.forms)==1 and page.forms[0]["action"].startswith("mailto:"), (name,"support form must not transmit to site")
             assert len(page.script_paths)==1 and page.script_paths[0].startswith(BASE+"/assets/scripts/support.js?")
@@ -151,6 +162,7 @@ def check():
         assert re.fullmatch(r"\d{4}-\d{2}-\d{2}",u.find("s:lastmod",ns).text)
     for ref in re.findall(r"\]\(([^)]+)\)",(ROOT/"llms.txt").read_text()):
         check_ref(ref,"index.html")
+    assert all(SITE+p["route"] in (ROOT/"llms.txt").read_text() for p in COMPARISON_ARTICLES.values())
     assert "Current release: "+RELEASE+"." in (ROOT/"llms.txt").read_text()
     assert "Sitemap: "+SITE+"sitemap.xml" in (ROOT/"robots.txt").read_text()
     verification=ROOT/"googlea32b2021a4d5378d.html"

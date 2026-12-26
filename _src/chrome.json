@@ -41,7 +41,8 @@
       "Adjust external SRT subtitle timing earlier or later.",
       "Watch at your pace and stop playback automatically."
     ],
-    "hero_alt": "Kinest for iPhone: local video library and landscape video playback"
+    "hero_alt": "Kinest for iPhone: local video library and landscape video playback",
+    "compare": "Compare"
   },
   "tr": {
     "name": "Türkçe",
@@ -85,7 +86,8 @@
       "Harici SRT altyazısını erken veya geç göster.",
       "Oynatma hızını değiştir ve uyku zamanlayıcısını kullan."
     ],
-    "hero_alt": "Kinest iPhone yerel video kitaplığı ve yatay video oynatma ekranı"
+    "hero_alt": "Kinest iPhone yerel video kitaplığı ve yatay video oynatma ekranı",
+    "compare": "Karşılaştır"
   },
   "ja": {
     "name": "日本語",
@@ -129,7 +131,8 @@
       "外部SRT字幕を同期。",
       "再生速度と終了時間を設定。"
     ],
-    "hero_alt": "Kinestの動画ライブラリと横画面の再生画面"
+    "hero_alt": "Kinestの動画ライブラリと横画面の再生画面",
+    "compare": "比較"
   },
   "ko": {
     "name": "한국어",
@@ -173,7 +176,8 @@
       "외부 SRT 자막 타이밍을 조정합니다.",
       "재생 속도와 종료 시간을 설정합니다."
     ],
-    "hero_alt": "Kinest 로컬 동영상 라이브러리와 가로 재생 화면"
+    "hero_alt": "Kinest 로컬 동영상 라이브러리와 가로 재생 화면",
+    "compare": "비교"
   },
   "es": {
     "name": "Español",
@@ -217,7 +221,8 @@
       "Ajusta el tiempo de los subtítulos externos.",
       "Elige la velocidad y detén la reproducción."
     ],
-    "hero_alt": "Biblioteca local de Kinest y reproductor en horizontal para iPhone"
+    "hero_alt": "Biblioteca local de Kinest y reproductor en horizontal para iPhone",
+    "compare": "Comparativas"
   },
   "pt-BR": {
     "name": "Português (Brasil)",
@@ -261,6 +266,7 @@
       "Ajuste o tempo de legendas externas.",
       "Escolha a velocidade e encerre a reprodução."
     ],
-    "hero_alt": "Biblioteca local e reprodução de vídeo na horizontal do Kinest para iPhone"
+    "hero_alt": "Biblioteca local e reprodução de vídeo na horizontal do Kinest para iPhone",
+    "compare": "Comparações"
   }
 }

@@ -24,6 +24,14 @@ Features: recursive filename search, fast scrolling, watch-status filters, Date 
 - [Resume unfinished videos](https://emmre.github.io/kinest-support/guides/resume-video-playback/): See a blue progress bar in Kinest's Compact and Thumbnails library views and resume local videos where you left off.
 - [Playback speed & sleep timer](https://emmre.github.io/kinest-support/guides/playback-speed-sleep-timer/): Use Kinest's 0.5× to 2× playback speed, temporary 2× hold, and 15/30/60-minute or end-of-video sleep timer.
 
+## Comparisons
+
+- [Video player comparisons](https://emmre.github.io/kinest-support/comparisons/): source-based comparisons published by Kinest's developer.
+- [Kinest vs VLC for iPhone and iPad](https://emmre.github.io/kinest-support/comparisons/kinest-vs-vlc/): Compare Kinest and VLC on iPhone and iPad: free playback, local folders, file formats, subtitles and when each player is a better fit.
+- [Kinest vs Infuse for iPhone and iPad](https://emmre.github.io/kinest-support/comparisons/kinest-vs-infuse/): Compare Kinest and Infuse for local videos, pricing, SRT subtitles, media libraries and supported formats on iPhone and iPad.
+- [Free ad-free video players for iPhone](https://emmre.github.io/kinest-support/comparisons/free-ad-free-video-players-iphone/): Compare free video players for iPhone without ads: Kinest, VLC and reproduko. Choose by local files, formats, subtitles and playback needs.
+- [Which video player is best for local files on iPad?](https://emmre.github.io/kinest-support/comparisons/video-players-local-files-ipad/): Choose an iPad video player for downloaded MP4, MOV or MKV files. Compare Kinest, VLC and Infuse for folders, formats and media libraries.
+
 ## Support and privacy
 
 - [Support](https://emmre.github.io/kinest-support/support/): troubleshooting and contact.

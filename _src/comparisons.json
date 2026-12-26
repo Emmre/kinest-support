@@ -1,0 +1,360 @@
+{
+  "index": {
+    "route": "comparisons/",
+    "lang": "en",
+    "title": "Compare Free Video Players for iPhone & iPad | Kinest",
+    "description": "Compare Kinest with VLC, Infuse and reproduko. Find a free ad-free iPhone or iPad video player suited to local files, formats and subtitles.",
+    "og_description": "Compare video players for iPhone and iPad by file formats, price, library organization and subtitles.",
+    "heading": "Video player comparisons",
+    "kind": "comparisons",
+    "image": "assets/kinest-ad-free-social.jpg",
+    "lastmod": "2026-12-27"
+  },
+  "articles": {
+    "kinest-vs-vlc": {
+      "route": "comparisons/kinest-vs-vlc/",
+      "lang": "en",
+      "kind": "comparison",
+      "heading": "Kinest vs VLC for iPhone and iPad",
+      "title": "Kinest vs VLC: Free iPhone & iPad Video Players | Kinest",
+      "description": "Compare Kinest and VLC on iPhone and iPad: free playback, local folders, file formats, subtitles and when each player is a better fit.",
+      "og_description": "Compare Kinest and VLC on iPhone and iPad: free playback, local folders, file formats, subtitles and when each player is a better fit.",
+      "image": "assets/kinest-library-current.webp",
+      "image_alt": "Kinest local video library showing the actual folder and video interface",
+      "image_width": 667,
+      "image_height": 1450,
+      "lastmod": "2026-12-27",
+      "published": "2026-12-27",
+      "tag": "VLC alternative",
+      "lead": "Both Kinest and VLC are free choices for watching your own videos. Kinest focuses on a tidy local library and uncomplicated playback; VLC is the more versatile choice for unusual media formats and network sources.",
+      "columns": [
+        "Kinest",
+        "VLC"
+      ],
+      "rows": [
+        [
+          "Cost",
+          "Free; no advertising or subscription",
+          "Free and open source; donations welcome"
+        ],
+        [
+          "File types",
+          "Compatible MP4, MOV and M4V",
+          "Broad media format and codec support, including MKV"
+        ],
+        [
+          "Local files",
+          "Open through Files or add existing folders",
+          "Local media and files outside the app"
+        ],
+        [
+          "Network sources",
+          "No dedicated network streaming",
+          "SMB, FTP, NFS, DLNA and other sources"
+        ],
+        [
+          "Subtitles",
+          "External SRT with 0.1-second timing adjustment; available embedded tracks",
+          "Advanced subtitle formats including SSA; multi-track audio"
+        ],
+        [
+          "Playback",
+          "Resume, visible unfinished progress, speed and sleep timer",
+          "Playback history, speed control and advanced playback options"
+        ]
+      ],
+      "sections": [
+        [
+          "Choose Kinest for an existing folder library",
+          "If your videos are already compatible MP4, MOV or M4V files, Kinest lets you open one from Files or add a folder without rebuilding your organization. Use recursive filename search, watch filters and visible progress to find the next lesson or episode. Its free playback features do not depend on a Kinest account."
+        ],
+        [
+          "Choose VLC for more file types or network playback",
+          "VLC is a sensible first choice for a mixed collection with files that native iOS playback cannot handle, or for watching over a local media server. It supports more media types and advanced subtitle formats. Kinest does not claim MKV, AVI, WebM or network-streaming compatibility."
+        ],
+        [
+          "Can I use both?",
+          "Yes. Start with the actual file you need to play. Keep Kinest for compatible local folders and choose VLC when the file or source requires its broader support. There is no reason to replace a player that already fits your workflow."
+        ]
+      ],
+      "sources": [
+        "kinest",
+        "vlc",
+        "videolan"
+      ],
+      "related_guides": [
+        "local-video-files",
+        "search-video-folders",
+        "resume-video-playback"
+      ]
+    },
+    "kinest-vs-infuse": {
+      "route": "comparisons/kinest-vs-infuse/",
+      "lang": "en",
+      "kind": "comparison",
+      "heading": "Kinest vs Infuse for iPhone and iPad",
+      "title": "Kinest vs Infuse: Free Local Player or Media Library? | Kinest",
+      "description": "Compare Kinest and Infuse for local videos, pricing, SRT subtitles, media libraries and supported formats on iPhone and iPad.",
+      "og_description": "Compare Kinest and Infuse for local videos, pricing, SRT subtitles, media libraries and supported formats on iPhone and iPad.",
+      "image": "assets/kinest-library-current.webp",
+      "image_alt": "Kinest local video library showing the actual folder and video interface",
+      "image_width": 667,
+      "image_height": 1450,
+      "lastmod": "2026-12-27",
+      "published": "2026-12-27",
+      "tag": "Infuse alternative",
+      "lead": "Kinest is a fully free local video player without ads or a subscription. Infuse offers a polished multi-device media library, with a free tier and optional paid Pro upgrades for additional formats and features.",
+      "columns": [
+        "Kinest",
+        "Infuse"
+      ],
+      "rows": [
+        [
+          "Cost",
+          "Free; no subscriptions or paid unlocks",
+          "Free download; optional Pro subscriptions or lifetime purchase"
+        ],
+        [
+          "Library",
+          "Existing local file and folder hierarchy",
+          "Metadata, artwork and media library organization"
+        ],
+        [
+          "File types",
+          "Compatible MP4, MOV, M4V",
+          "Broad supported formats; additional formats require Pro"
+        ],
+        [
+          "Media sources",
+          "Files and locally available provider files",
+          "Local and network media sources; some cloud services and capabilities require Pro"
+        ],
+        [
+          "Subtitles",
+          "External SRT timing and available embedded tracks",
+          "Local and downloaded subtitles; format support varies"
+        ],
+        [
+          "Devices",
+          "iPhone and iPad",
+          "iPhone, iPad, Mac, Apple TV and Vision"
+        ]
+      ],
+      "sections": [
+        [
+          "Choose Kinest if local files are the whole job",
+          "For saved videos, classes, lectures or recordings, a folder and filename may be more useful than movie metadata. Kinest keeps the existing structure, adds within-folder and recursive search, and shows unfinished playback directly in the list. There are no premium unlocks for those features."
+        ],
+        [
+          "Choose Infuse for a curated media library",
+          "If you maintain a NAS or a collection on a media server, Infuse provides artwork, automatic organization and broader device integration. Pro adds features such as additional format support, advanced audio and more synchronization options. Check the current tier requirements before purchasing."
+        ],
+        [
+          "What about a free Infuse alternative?",
+          "Kinest is an alternative for the local, compatible-file workflow, not a replacement for all Infuse capabilities. If you need MKV, Dolby Vision guarantees, a Plex or Jellyfin collection, or Apple TV integration, check Infuse and its current supported tiers rather than assuming every free player offers them."
+        ]
+      ],
+      "sources": [
+        "kinest",
+        "infuse",
+        "infuse-sub"
+      ],
+      "related_guides": [
+        "local-video-files",
+        "srt-subtitles-sync",
+        "resume-video-playback"
+      ]
+    },
+    "free-ad-free-video-players-iphone": {
+      "route": "comparisons/free-ad-free-video-players-iphone/",
+      "lang": "en",
+      "kind": "comparison",
+      "heading": "Free ad-free video players for iPhone",
+      "title": "Free Ad-Free Video Players for iPhone: Which Fits You? | Kinest",
+      "description": "Compare free video players for iPhone without ads: Kinest, VLC and reproduko. Choose by local files, formats, subtitles and playback needs.",
+      "og_description": "Compare free video players for iPhone without ads: Kinest, VLC and reproduko. Choose by local files, formats, subtitles and playback needs.",
+      "image": "assets/kinest-offline-playback.webp",
+      "image_alt": "Actual Kinest iPhone player showing a video playing offline",
+      "image_width": 667,
+      "image_height": 1450,
+      "lastmod": "2026-12-27",
+      "published": "2026-12-27",
+      "tag": "No ads",
+      "lead": "An ad-free video player should let you watch your own files without interruptions. Kinest, VLC and reproduko are free options with different strengths. Start with your file formats, whether you need network playback, and whether you want a simple folder-first library.",
+      "columns": [
+        "Kinest",
+        "VLC",
+        "reproduko"
+      ],
+      "rows": [
+        [
+          "Business model",
+          "Free, no ads or subscription",
+          "Free, open source; donation-supported",
+          "Free, no ads; optional tips"
+        ],
+        [
+          "Local library",
+          "Existing folders, file search and watch progress",
+          "Local media, mixed audio/video collection",
+          "Files, folders, playlists and recents"
+        ],
+        [
+          "Formats",
+          "Apple-compatible MP4, MOV, M4V",
+          "Wide format coverage",
+          "MKV, MP4, MOV, AVI, WebM and more"
+        ],
+        [
+          "Subtitles",
+          "External SRT timing + embedded tracks",
+          "Advanced subtitle formats",
+          "SRT, ASS, SSA and other formats"
+        ],
+        [
+          "Good fit",
+          "Focused local video viewing",
+          "Mixed formats or network media",
+          "More codecs, playlists or private files"
+        ]
+      ],
+      "sections": [
+        [
+          "Kinest: focused on local videos",
+          "Kinest needs no account, shows no ads and has no paid playback features. If your files are already compatible with native iOS playback, it offers direct Files access, folder search, playback progress and subtitle timing without a streaming catalog."
+        ],
+        [
+          "VLC: flexible format support",
+          "VLC is a free, open-source media player with extensive audio and video support. For an unusual container, advanced subtitles or network sources, VLC is worth trying. It is not a subscription service."
+        ],
+        [
+          "reproduko: broad formats and private media",
+          "The reproduko App Store listing describes a tip-supported player with no ads, numerous codecs, playlists and a private area protected by device authentication. Its more extensive format support makes it another option when native playback is insufficient."
+        ],
+        [
+          "A quick way to decide before downloading",
+          "Check the filename extension and the codec, download a representative video for offline use, then try opening it with your preferred app. Verify subtitle sync and resuming with an actual file. A locally stored file needs no network; files stored only in cloud providers must first be retrieved. Do not assume every MP4 uses a supported codec."
+        ]
+      ],
+      "sources": [
+        "kinest",
+        "vlc",
+        "videolan",
+        "reproduko"
+      ],
+      "related_guides": [
+        "ad-free-offline-video-player",
+        "local-video-files",
+        "srt-subtitles-sync"
+      ]
+    },
+    "video-players-local-files-ipad": {
+      "route": "comparisons/video-players-local-files-ipad/",
+      "lang": "en",
+      "kind": "comparison",
+      "heading": "Which video player is best for local files on iPad?",
+      "title": "Best iPad Video Players for Local Files: Compare Your Options | Kinest",
+      "description": "Choose an iPad video player for downloaded MP4, MOV or MKV files. Compare Kinest, VLC and Infuse for folders, formats and media libraries.",
+      "og_description": "Choose an iPad video player for downloaded MP4, MOV or MKV files. Compare Kinest, VLC and Infuse for folders, formats and media libraries.",
+      "image": "assets/kinest-ipad-search.webp",
+      "image_alt": "Kinest iPad library search with matching file results",
+      "image_width": 850,
+      "image_height": 1133,
+      "lastmod": "2026-12-27",
+      "published": "2026-12-27",
+      "tag": "iPad library",
+      "lead": "The best iPad player depends on how your files are organized. A folder of downloaded lessons has different needs from a large mixed-codec movie library or a NAS collection. Here is a practical way to choose without changing your file organization unnecessarily.",
+      "columns": [
+        "Kinest",
+        "VLC",
+        "Infuse"
+      ],
+      "rows": [
+        [
+          "Use case",
+          "Existing local folders, lessons, recordings",
+          "Mixed media formats and network sources",
+          "Curated movies and TV libraries"
+        ],
+        [
+          "Cost",
+          "Free, no account or subscription",
+          "Free and open source",
+          "Free tier plus optional Pro"
+        ],
+        [
+          "File compatibility",
+          "Compatible MP4, MOV, M4V",
+          "Broad formats including MKV",
+          "Broad format coverage; some require Pro"
+        ],
+        [
+          "Folder workflow",
+          "Add folders, recursive search, sort/filter, progress",
+          "Local and external files, network browsing",
+          "Library view, metadata and network sources"
+        ],
+        [
+          "Subtitles",
+          "External SRT with timing adjustment",
+          "Advanced subtitle support",
+          "Local subtitles and subtitle downloads"
+        ]
+      ],
+      "sections": [
+        [
+          "For courses, recordings and folder-based collections",
+          "Kinest is designed for this workflow. Add folders from Files and search across accessible subfolders by filename. Unfinished videos show a progress bar in Compact and Thumbnails views. Date Added sorting is available when the storage provider exposes that metadata. Fast scrolling helps navigate long lists."
+        ],
+        [
+          "For a mixed collection of uncommon video formats",
+          "Choose VLC when many files are MKV or other formats outside Kinest’s supported containers. A file extension alone does not guarantee compatibility; the video and audio codecs also matter."
+        ],
+        [
+          "For a movie collection on a media server",
+          "Infuse may be a better fit if you want cover art, automatic metadata and a library spanning multiple Apple devices. It has a free tier, with optional Pro for specified additional features. Kinest has no dedicated NAS or media-server streaming client."
+        ],
+        [
+          "Before an offline flight or train ride",
+          "Open representative files before leaving home. Make sure every file is downloaded to your device and subtitles are available locally. Test progress resume with a short clip, and confirm that the app handles both video and audio correctly."
+        ]
+      ],
+      "sources": [
+        "kinest",
+        "vlc",
+        "infuse"
+      ],
+      "related_guides": [
+        "search-video-folders",
+        "resume-video-playback",
+        "playback-speed-sleep-timer"
+      ]
+    }
+  },
+  "sources": {
+    "kinest": {
+      "label": "Kinest — official App Store listing",
+      "url": "https://apps.apple.com/app/id6828201465"
+    },
+    "vlc": {
+      "label": "VLC for iPhone and iPad — App Store",
+      "url": "https://apps.apple.com/us/app/vlc-media-player/id650377962?platform=ipad"
+    },
+    "videolan": {
+      "label": "VideoLAN — official VLC project",
+      "url": "https://www.videolan.org/vlc/"
+    },
+    "infuse": {
+      "label": "Firecore — Infuse features and Pro tiers",
+      "url": "https://firecore.com/infuse"
+    },
+    "infuse-sub": {
+      "label": "Firecore — using subtitles",
+      "url": "https://support.firecore.com/hc/en-us/articles/215090967-Using-Subtitles"
+    },
+    "reproduko": {
+      "label": "reproduko — official App Store listing",
+      "url": "https://apps.apple.com/app/id6831270312"
+    }
+  }
+}

@@ -32,8 +32,11 @@ PAGES = read_json("pages.json")
 LOCALES = read_json("locales.json")
 CHROME = read_json("chrome.json")
 GUIDES = read_json("guides.json")
+COMPARISONS = read_json("comparisons.json")
+COMPARISON_ARTICLES = COMPARISONS["articles"]
+PAGES.update({"comparisons": COMPARISONS["index"], **COMPARISON_ARTICLES})
 LANG_ROUTES = {page["lang"]: page["route"] for page in PAGES.values() if page["kind"] == "landing"}
-LEGACY = {key + ".html": page["route"] for key, page in PAGES.items() if key != "index"}
+LEGACY = {key + ".html": page["route"] for key, page in PAGES.items() if key != "index" and page["kind"] not in {"comparison", "comparisons"}}
 
 def e(value):
     return escape(str(value), quote=True)
@@ -77,11 +80,12 @@ def header(page):
     lang = page["lang"]
     copy = CHROME[lang]
     home_route = LANG_ROUTES[lang]
-    active = "guides" if page["kind"] == "article" else page["kind"]
+    active = {"article": "guides", "comparison": "comparisons"}.get(page["kind"], page["kind"])
     nav_html = "".join(
         link(route, label, current=active == kind)
-        for route, label, kind in zip([home_route, "guides/", "support/", "privacy/"], copy["nav"],
-                                      ["landing", "guides", "support", "privacy"])
+        for route, label, kind in zip([home_route, "guides/", "comparisons/", "support/", "privacy/"],
+                                      [*copy["nav"][:2], copy["compare"], *copy["nav"][2:]],
+                                      ["landing", "guides", "comparisons", "support", "privacy"])
     )
     choices = "".join(
         f'<a href="{href(route)}" lang="{e(code)}" hreflang="{e(code)}"'
@@ -107,7 +111,7 @@ def footer(page):
     return f'''<footer class="site-footer"><div class="container">
       <div class="footer-grid">
         <div class="footer-brand">{brand(LANG_ROUTES[page["lang"]], "Kinest")}<p>{e(c["brand"])}</p><p class="muted">{e(c["promise"])}</p></div>
-        <nav aria-label="{e(c["discover"])}"><h2>{e(c["discover"])}</h2>{link(LANG_ROUTES[page["lang"]],c["nav"][0])}{link("guides/",c["all_guides"])}</nav>
+        <nav aria-label="{e(c["discover"])}"><h2>{e(c["discover"])}</h2>{link(LANG_ROUTES[page["lang"]],c["nav"][0])}{link("guides/",c["all_guides"])}{link("comparisons/",c["compare"])}</nav>
         <nav aria-label="{e(c["help"])}"><h2>{e(c["help"])}</h2>{link("support/",c["nav"][2])}{link("support/#contact",c["contact"])}</nav>
         <nav aria-label="{e(c["legal"])}"><h2>{e(c["legal"])}</h2>{link("privacy/",c["privacy"])}</nav>
       </div>
@@ -171,6 +175,7 @@ def landing(key, page):
       </section>
       {product_guides(c)}
       {features}
+      {comparison_teaser() if key == "index" else ""}
     </main>'''
 
 
@@ -190,6 +195,7 @@ def guides_page():
       {breadcrumb(("Home",""),("Guides","guides/"))}
       <h1>Video player guides</h1><p class="intro">Learn to play local videos, manage folders, sync SRT subtitles and resume playback on iPhone and iPad. These practical guides use Kinest's actual interface.</p>
       </section><div class="guide-index-list">{"".join(cards)}</div>
+      {comparison_teaser()}
       <p class="help-note">Need to solve a specific issue? {link("support/","Visit Support")}</p></main>'''
 
 
@@ -204,7 +210,65 @@ def article_page(key, page):
         <figure class="article-visual"><img src="{asset(page["image"])}" alt="{e(page["image_alt"])}" width="{page["image_width"]}" height="{page["image_height"]}" decoding="async"><figcaption>{e(page["image_caption"])}</figcaption></figure>
       </div>
       <section class="related-guides" id="related"><h2>Related guides</h2><div>{related}</div></section>
+      {comparison_teaser() if key in ("ad-free-offline-video-player", "local-video-files") else ""}
       <div class="guide-end"><p>Kinest is free, with no ads, account or subscription.</p>{app_button("Download on the App Store")}</div>
+    </main>'''
+
+
+def comparison_teaser():
+    return f'''<section class="comparison-teaser"><div><p class="small-label">Choosing a player?</p>
+      <h2>Find the right fit for your files.</h2><p>Compare Kinest with other video players for iPhone and iPad, from pricing to file format support.</p></div>
+      {link("comparisons/", "Explore comparisons →", "text-link")}</section>'''
+
+
+def comparisons_page():
+    cards = "".join(
+        f'<article class="comparison-card"><p class="small-label">{e(p["tag"])}</p>'
+        f'<h2>{link(p["route"], p["heading"])}</h2><p>{e(p["description"])}</p>'
+        f'{link(p["route"], "Read comparison →", "text-link")}</article>'
+        for p in COMPARISON_ARTICLES.values()
+    )
+    return f'''<main id="content" class="container comparison-index">
+      <section class="document-intro">{breadcrumb(("Home",""),("Comparisons","comparisons/"))}
+        <h1>Video player comparisons</h1><p class="intro">Find the right player for your own files. Compare free and paid options for iPhone and iPad by cost, file compatibility, library workflow and subtitles.</p>
+        <p class="document-meta">Published by Kinest's developer. Based on official product information; not independent hands-on benchmarks.</p>
+      </section><div class="comparison-grid">{cards}</div>
+      <section class="comparison-teaser"><div><h2>Already using Kinest?</h2><p>Learn how to open, organize and play your files.</p></div>{link("guides/","Browse guides →","text-link")}</section>
+    </main>'''
+
+
+def comparison_page(page):
+    columns = "".join(f'<th scope="col">{e(name)}</th>' for name in page["columns"])
+    rows = "".join(
+        f'<tr><th scope="row">{e(row[0])}</th>' + "".join(f'<td>{e(cell)}</td>' for cell in row[1:]) + '</tr>'
+        for row in page["rows"]
+    )
+    sections = "".join(f'<section><h2>{e(title)}</h2><p>{e(body)}</p></section>' for title, body in page["sections"])
+    sources = "".join(
+        f'<li><a href="{e(COMPARISONS["sources"][key]["url"])}">{e(COMPARISONS["sources"][key]["label"])}</a></li>'
+        for key in page["sources"]
+    )
+    guides = "".join(link(PAGES[key]["route"], PAGES[key]["heading"]+" →", "text-link") for key in page["related_guides"])
+    further = "".join(link(p["route"], p["heading"]+" →", "text-link") for p in COMPARISON_ARTICLES.values() if p is not page)
+    return f'''<main class="container comparison-detail" id="content">
+      <section class="document-intro">{breadcrumb(("Home",""),("Comparisons","comparisons/"),(page["heading"],page["route"]))}
+        <p class="small-label">{e(page["tag"])}</p><h1>{e(page["heading"])}</h1>
+        <p class="intro">{e(page["lead"])}</p><p class="document-meta">By Kinest's developer · Sources checked <time datetime="{e(page["lastmod"])}">{e(page["lastmod"])}</time></p>
+      </section>
+      <section class="comparison-matrix" aria-labelledby="matrix-heading"><h2 id="matrix-heading">At a glance</h2>
+        <p class="muted">Compare the documented features. Availability can vary by app version, file codec and region.</p>
+        <div class="matrix-scroll" tabindex="0" role="region" aria-label="Feature comparison table, scroll horizontally if needed">
+          <table><caption class="sr-only">Comparison of {e(", ".join(page["columns"]))}</caption><thead><tr><th scope="col">Feature</th>{columns}</tr></thead><tbody>{rows}</tbody></table>
+        </div><p class="matrix-hint">Scroll across the table to see all columns.</p>
+      </section>
+      <div class="comparison-body">
+        <article class="document">{sections}
+        <section><h2>Sources and methodology</h2><p>We develop Kinest, so this is a first-party comparison. The other apps' features are based on their official documentation and App Store listings, not a controlled performance test. No claims of comparative battery life, speed or reliability are made. Check the current listings for changes.</p><ul class="comparison-sources">{sources}</ul></section></article>
+        <figure class="article-visual"><img src="{asset(page["image"])}" alt="{e(page["image_alt"])}" width="{page["image_width"]}" height="{page["image_height"]}" loading="lazy" decoding="async"><figcaption>Actual Kinest interface.</figcaption></figure>
+      </div>
+      <section class="related-guides"><h2>Learn how to use Kinest</h2><div>{guides}</div></section>
+      <section class="related-guides"><h2>More comparisons</h2><div>{further}</div></section>
+      <div class="guide-end"><p>Try Kinest for compatible local files. No ads, account or subscription.</p>{app_button("Download on the App Store")}</div>
     </main>'''
 
 
@@ -249,6 +313,21 @@ def schema_for(key, page):
                    "author":{"@id":PERSON_ID},"publisher":{"@id":PERSON_ID},
                    "mainEntityOfPage":{"@id":url+"#page"},"dateModified":page["lastmod"]}
         nodes.append(article)
+    elif page["kind"] == "comparison":
+        webpage["about"] = [{"@id":APP_ID}] + [{"@type":"Thing","name":name} for name in page["columns"] if name != "Kinest"]
+        article = {"@type":"Article","@id":url+"#article","headline":page["heading"],
+                   "description":page["description"],"image":absolute(page["image"]),"inLanguage":"en",
+                   "author":{"@id":PERSON_ID},"publisher":{"@id":PERSON_ID},
+                   "mainEntityOfPage":{"@id":url+"#page"},"datePublished":page["published"],"dateModified":page["lastmod"],
+                   "citation":[COMPARISONS["sources"][key]["url"] for key in page["sources"]]}
+        nodes.append(article)
+        webpage["mainEntity"]={"@id":article["@id"]}
+    elif page["kind"] == "comparisons":
+        webpage["@type"]="CollectionPage"
+        nodes.append({"@type":"ItemList","@id":url+"#comparison-list","itemListElement":[
+            {"@type":"ListItem","position":i+1,"url":absolute(p["route"]),"name":p["heading"]}
+            for i,p in enumerate(COMPARISON_ARTICLES.values())]})
+        webpage["mainEntity"]={"@id":url+"#comparison-list"}
     elif page["kind"] == "guides":
         webpage["@type"]="CollectionPage"
         nodes.append({"@type":"ItemList","@id":url+"#guide-list","itemListElement":[
@@ -261,6 +340,7 @@ def schema_for(key, page):
     if page["kind"] != "landing":
         crumbs=[("Home",SITE)]
         if page["kind"]=="article":crumbs.append(("Guides",absolute("guides/")))
+        if page["kind"]=="comparison":crumbs.append(("Comparisons",absolute("comparisons/")))
         crumbs.append((page.get("heading",page["title"]),url))
         crumb_id=url+"#breadcrumb"
         nodes.append({"@type":"BreadcrumbList","@id":crumb_id,"itemListElement":[
@@ -280,7 +360,7 @@ def metadata(key, page):
         f'<link rel="canonical" href="{url}">',
         f'<meta property="og:title" content="{title}">',
         f'<meta property="og:description" content="{og_desc}">',
-        f'<meta property="og:type" content="{"article" if page["kind"] == "article" else "website"}">',
+        f'<meta property="og:type" content="{"article" if page["kind"] in {"article", "comparison"} else "website"}">',
         f'<meta property="og:url" content="{url}">',
         '<meta property="og:site_name" content="Kinest">',
         f'<meta property="og:image" content="{image}">',
@@ -303,7 +383,8 @@ def metadata(key, page):
 def render_page(key,page):
     kind=page["kind"]
     content = {"landing":lambda:landing(key,page),"guides":guides_page,
-               "article":lambda:article_page(key,page),"privacy":lambda:privacy_page(page),
+               "article":lambda:article_page(key,page),"comparisons":comparisons_page,
+               "comparison":lambda:comparison_page(page),"privacy":lambda:privacy_page(page),
                "support":lambda:fragment("support.html")}[kind]()
     extra_head = f'<script src="{asset("assets/scripts/support.js")}?v={fingerprint("assets/scripts/support.js")}" defer></script>' if kind=="support" else ""
     template = Template((SOURCE/"layout.html").read_text())
@@ -348,7 +429,9 @@ def sitemap():
 def llms():
     text=(SOURCE/"llms-template.txt").read_text(encoding="utf-8")
     version=RELEASE
-    return text.replace("{{version}}",version)
+    comparison_links = ["- [Video player comparisons]("+absolute("comparisons/")+"): source-based comparisons published by Kinest's developer."]
+    comparison_links += [f'- [{p["heading"]}]({absolute(p["route"])}): {p["description"]}' for p in COMPARISON_ARTICLES.values()]
+    return text.replace("{{version}}",version).replace("{{comparisons}}", "\n".join(comparison_links))
 
 
 def build(check=False):

@@ -58,3 +58,11 @@ Additional official migration references:
 - https://developers.google.com/search/docs/specialty/international/localized-versions
 - https://www2.bing.com/webmasters/help/Webmaster-Guidelines-30fba23a
 - https://schema.org/SoftwareApplication
+
+## Comparison content (2026-12-27)
+
+The English comparisons index and four unique articles target VLC alternatives, free Infuse alternatives, ad-free iPhone players and local iPad video workflows. The articles openly identify Kinest's developer and explicitly distinguish documented feature comparisons from hands-on tests or performance rankings. Cite official app listings and publisher documentation; distinguish free versus paid tiers, acknowledge competing products' real advantages, and retain the actual Kinest codec limits. Use Article, CollectionPage, ItemList and BreadcrumbList with visible content and citations; do not add Review or rating markup for untested competitors. All comparison routes are clean directory URLs with unique title/description, canonical links and generated sitemap and llms.txt entries. No fake translations or hreflang. Keep sources and cited feature availability updated when relevant products change.
+
+- https://developers.google.com/search/docs/specialty/ecommerce/write-high-quality-reviews
+- https://developers.google.com/search/docs/fundamentals/creating-helpful-content
+- https://schema.org/Article

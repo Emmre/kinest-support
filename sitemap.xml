@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://emmre.github.io/kinest-support/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://emmre.github.io/kinest-support/" />
     <xhtml:link rel="alternate" hreflang="tr" href="https://emmre.github.io/kinest-support/tr/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://emmre.github.io/kinest-support/ja/" />
@@ -68,11 +68,11 @@
   </url>
   <url>
     <loc>https://emmre.github.io/kinest-support/guides/ad-free-offline-video-player/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://emmre.github.io/kinest-support/guides/local-video-files/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://emmre.github.io/kinest-support/guides/resume-video-playback/</loc>
@@ -92,7 +92,7 @@
   </url>
   <url>
     <loc>https://emmre.github.io/kinest-support/guides/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://emmre.github.io/kinest-support/support/</loc>
@@ -101,5 +101,25 @@
   <url>
     <loc>https://emmre.github.io/kinest-support/privacy/</loc>
     <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://emmre.github.io/kinest-support/comparisons/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://emmre.github.io/kinest-support/comparisons/kinest-vs-vlc/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://emmre.github.io/kinest-support/comparisons/kinest-vs-infuse/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://emmre.github.io/kinest-support/comparisons/free-ad-free-video-players-iphone/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://emmre.github.io/kinest-support/comparisons/video-players-local-files-ipad/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
 </urlset>

@@ -5,15 +5,16 @@ Free, ad-free, native offline video player for iPhone and iPad. No account or su
 - [Website](https://emmre.github.io/kinest-support/)
 - [App Store](https://apps.apple.com/app/id6828201465)
 - [Guides](https://emmre.github.io/kinest-support/guides/)
+- [Compare video players](https://emmre.github.io/kinest-support/comparisons/)
 - [Support](https://emmre.github.io/kinest-support/support/)
 - [Privacy](https://emmre.github.io/kinest-support/privacy/)
 
 ## Structure
 
-- `_src/`: shared layout, translated navigation and landing copy, page metadata, guides, schema and content fragments.
+- `_src/`: shared layout, translated navigation and landing copy, page metadata, guides, comparison data and verified source links, schema and content fragments.
 - `assets/`: actual app visuals, a single graphite stylesheet, and a progressive-enhancement support script.
 - `scripts/`: dependency-free Python 3 generator, validator, and prefix-aware local preview.
-- `guides/<topic>/index.html`, `support/index.html`, `privacy/index.html`, locale directories: generated canonical HTML.
+- `guides/<topic>/index.html`, `comparisons/<topic>/index.html`, `support/index.html`, `privacy/index.html`, locale directories: generated canonical HTML.
 - Legacy .html files: permanent compatibility stubs for bookmarks, installed-app links and indexed URLs.
 - `release.json`: one source for app version metadata.
 - `googlea32b2021a4d5378d.html`, `BingSiteAuth.xml`: preserve verification files.

@@ -6,7 +6,7 @@
     "description": "Kinest: free, ad-free offline video player for iPhone and iPad. Play MP4, MOV and M4V, search folders, sync SRT and resume. No account or subscription.",
     "og_description": "Kinest is a free, ad-free offline video player for iPhone and iPad. Play local MP4, MOV and M4V, search folders, sync SRT subtitles and resume videos. No account or subscription.",
     "image": "assets/kinest-ad-free-social.jpg",
-    "lastmod": "2026-12-26",
+    "lastmod": "2026-12-27",
     "kind": "landing"
   },
   "tr": {
@@ -66,7 +66,7 @@
     "description": "Watch your own MP4, MOV and M4V files offline on iPhone and iPad with Kinest, a free video player with no ads, account or subscription.",
     "og_description": "Watch your own MP4, MOV and M4V files offline on iPhone and iPad with Kinest, a free video player with no ads, account or subscription.",
     "image": "assets/kinest-offline-playback.webp",
-    "lastmod": "2026-12-26",
+    "lastmod": "2026-12-27",
     "kind": "article",
     "heading": "How to watch local videos on iPhone or iPad without ads",
     "lead": "Kinest is a free ad-free video player for iPhone and iPad. It plays compatible videos you already have in Files, without a Kinest account, subscription, or internet connection for locally available files.",
@@ -100,7 +100,7 @@
     "description": "Open compatible local video files from the iOS Files app without duplicating them, or add folders to the Kinest library.",
     "og_description": "Open compatible local video files from the iOS Files app without duplicating them, or add folders to the Kinest library.",
     "image": "assets/kinest-library-current.webp",
-    "lastmod": "2026-12-26",
+    "lastmod": "2026-12-27",
     "kind": "article",
     "heading": "How to play MP4, MOV and M4V files from Files on iPhone",
     "lead": "Kinest uses Apple's AVPlayer and AVFoundation for compatible MP4, MOV and M4V files. Use the native Files picker to open a file once or add existing folders to a reusable library on iPhone or iPad.",
@@ -270,7 +270,7 @@
     "description": "Practical Kinest guides for offline playback, local Files, SRT subtitles, folder search, progress, playback speed and sleep timer.",
     "og_description": "Practical Kinest guides for offline playback, local Files, SRT subtitles, folder search, progress, playback speed and sleep timer.",
     "image": "assets/kinest-ad-free-social.jpg",
-    "lastmod": "2026-12-26",
+    "lastmod": "2026-12-27",
     "kind": "guides",
     "heading": "Kinest video player guides"
   },
