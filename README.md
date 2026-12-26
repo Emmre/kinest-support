@@ -1,25 +1,38 @@
 # Kinest — Official website and support
 
-Kinest is a free, ad-free, native offline video player for iPhone and iPad. No account or subscription is required.
+Free, ad-free, native offline video player for iPhone and iPad. No account or subscription required.
 
 - [Website](https://emmre.github.io/kinest-support/)
 - [App Store](https://apps.apple.com/app/id6828201465)
-- [Guides](https://emmre.github.io/kinest-support/guides.html)
-- [Support](https://emmre.github.io/kinest-support/support.html)
-- [Privacy Policy](https://emmre.github.io/kinest-support/privacy.html)
+- [Guides](https://emmre.github.io/kinest-support/guides/)
+- [Support](https://emmre.github.io/kinest-support/support/)
+- [Privacy](https://emmre.github.io/kinest-support/privacy/)
 
-## Website structure
+## Structure
 
-Static HTML/CSS on GitHub Pages. Six localized landing pages (EN, TR, JA, KO, ES, PT-BR), six focused English guides with real Kinest screenshots, support, privacy, sitemap, crawler policy reference and optional llms.txt. No backend, JavaScript framework, tracking SDK or paid service.
+- `_src/`: shared layout, translated navigation and landing copy, page metadata, guides, schema and content fragments.
+- `assets/`: actual app visuals, a single graphite stylesheet, and a progressive-enhancement support script.
+- `scripts/`: dependency-free Python 3 generator, validator, and prefix-aware local preview.
+- `guides/<topic>/index.html`, `support/index.html`, `privacy/index.html`, locale directories: generated canonical HTML.
+- Legacy .html files: permanent compatibility stubs for bookmarks, installed-app links and indexed URLs.
+- `release.json`: one source for app version metadata.
+- `googlea32b2021a4d5378d.html`, `BingSiteAuth.xml`: preserve verification files.
 
-See [SEO_AND_GEO.md](SEO_AND_GEO.md) for maintenance, indexing and post-deployment verification.
+## Development
 
-## Local preview
+Edit source, not generated HTML. No frontend framework, runtime layout injection, backend or analytics.
 
-Run `python3 -m http.server 8000` from the repository root and open http://localhost:8000/. Run `python3 scripts/check_site.py` for offline metadata, links, schema and sitemap validation.
+```sh
+python3 scripts/build_site.py
+python3 scripts/check_site.py
+python3 scripts/build_site.py --check
+python3 scripts/serve_site.py --port 8000
+```
+
+Open http://localhost:8000/kinest-support/. GitHub Pages deploys committed static files from main. Commit source and generated output together. Keep the old root style.css only for cached legacy pages.
+
+For each app release edit release.json and run the generator/checks; review affected guides and screenshot accuracy, not just the version. Design images contain no version-specific marketing copy. See [SEO/GEO maintenance](SEO_AND_GEO.md) and [design system](DESIGN.md).
+
+The support form prepares an email draft. It does not transmit user information or report a delivery success; the visitor sends it in their email client.
 
 Copyright © 2026 Emre Saraç.
-
-## Release version
-
-Edit the single source `release.json` on each release. Run `python3 scripts/sync_release.py` to regenerate static version values in the HTML, JSON-LD and llms.txt, then `python3 scripts/check_site.py` to reject stale release metadata before committing. Review feature descriptions and screenshots separately; the release version does not imply any feature was added unless verified.

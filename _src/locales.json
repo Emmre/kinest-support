@@ -1,0 +1,162 @@
+{
+  "index": {
+    "h1": "No ads.Just videos.",
+    "lead": "Kinest is a free, ad-free video player for iPhone and iPad. Watch compatible MP4, MOV and M4V files offline, search your folders, sync SRT subtitles and resume where you left off.",
+    "app_store": "Download on the App Store"
+  },
+  "tr": {
+    "h1": "Reklam yok. Sadece videoların.",
+    "lead": "Kinest, iPhone ve iPad için ücretsiz, reklamsız ve hesap gerektirmeyen bir çevrimdışı video oynatıcıdır. Uyumlu MP4, MOV ve M4V dosyalarını Dosyalar uygulamasından aç; klasörlerde ara, SRT altyazıları ekle ve kaldığın yerden devam et.",
+    "app_store": "App Store’dan indir",
+    "features": [
+      {
+        "title": "Reklamsız ve çevrimdışı izle",
+        "body": "Yerel olarak kullanılabilen videoları internet olmadan oynat. Abonelik veya üyelik gerekmez. Bulut dosyaları için internet gerekebilir."
+      },
+      {
+        "title": "Klasörleri düzenini bozmadan kullan",
+        "body": "Var olan klasörleri video kaynağı olarak ekle. Alt klasörlerde dosya adına göre ara, büyük listelerde hızlı kaydır, izleme durumuna göre filtrele."
+      },
+      {
+        "title": "SRT altyazı ve ses",
+        "body": "Harici SRT altyazıyı içe aktar, zamanlamayı 0,1 saniyelik adımlarla ayarla ve mevcut ses veya altyazı parçalarını seç."
+      },
+      {
+        "title": "Kaldığın yerden devam et",
+        "body": "Kompakt ve küçük resimli listelerde yarıda kalan videonun ilerleme çubuğunu gör. Oynatma geçmişi cihazında kalır."
+      },
+      {
+        "title": "Oynatma kontrolü",
+        "body": "0,5×–2× hız, geçici 2× basılı tutma, Fit/Fill/Stretch ve 15, 30, 60 dakika veya video sonunda uyku zamanlayıcısı."
+      },
+      {
+        "title": "Desteklenen biçimler",
+        "body": "iOS 17 veya iPadOS 17 ve sonrası. Uyumlu MP4, MOV ve M4V; kodek desteği cihaza bağlıdır. MKV, AVI, WebM veya çevrimiçi akış desteği vaat edilmez."
+      }
+    ]
+  },
+  "ja": {
+    "h1": "広告なし。動画を楽しもう。",
+    "lead": "KinestはiPhone・iPadでローカル動画を再生できる無料の動画プレーヤーです。広告、アカウント登録、サブスクリプションは不要。対応するMP4、MOV、M4Vを「ファイル」から開き、フォルダ検索、SRT字幕、続きからの再生を利用できます。",
+    "app_store": "App Storeでダウンロード",
+    "features": [
+      {
+        "title": "オフライン再生・広告なし",
+        "body": "端末に保存されている動画はインターネットなしで再生できます。クラウド上のファイルはアクセスやダウンロードに通信が必要な場合があります。"
+      },
+      {
+        "title": "フォルダと動画の検索",
+        "body": "既存のフォルダをライブラリに追加し、サブフォルダのファイル名を検索。大量の動画を高速スクロールし、視聴状況で絞り込めます。"
+      },
+      {
+        "title": "SRT字幕と音声トラック",
+        "body": "外部SRT字幕を読み込み、0.1秒単位でタイミングを調整。動画に含まれる対応音声・字幕トラックも選択できます。"
+      },
+      {
+        "title": "続きから視聴",
+        "body": "未完了の動画にはコンパクト表示とサムネイル表示の両方で進行状況が表示されます。再生履歴は端末内に保存されます。"
+      },
+      {
+        "title": "速度とスリープタイマー",
+        "body": "0.5倍〜2倍の再生速度、一時的な2倍速、画面表示モード、15・30・60分または動画終了時のスリープタイマー。"
+      },
+      {
+        "title": "対応形式",
+        "body": "iOS 17・iPadOS 17以降。対応MP4、MOV、M4Vの再生は端末のコーデック対応に依存します。MKV、AVI、WebM、ネットワークストリーミングは対応を保証していません。"
+      }
+    ]
+  },
+  "ko": {
+    "h1": "광고 없이. 내 동영상만.",
+    "lead": "Kinest는 iPhone 및 iPad에서 로컬 동영상을 재생하는 무료 앱입니다. 광고, 계정, 구독 없이 파일 앱에서 호환되는 MP4, MOV, M4V 동영상을 열고 폴더를 검색하거나 SRT 자막을 추가하고 이어서 볼 수 있습니다.",
+    "app_store": "App Store에서 다운로드",
+    "features": [
+      {
+        "title": "광고 없는 오프라인 재생",
+        "body": "기기에 저장된 동영상은 인터넷 연결 없이 재생할 수 있습니다. 클라우드 파일을 내려받거나 접근할 때는 연결이 필요할 수 있습니다."
+      },
+      {
+        "title": "폴더와 동영상 검색",
+        "body": "기존 폴더를 라이브러리에 추가하고 하위 폴더에서 파일 이름을 검색하세요. 큰 목록을 빠르게 스크롤하고 시청 상태로 필터링할 수 있습니다."
+      },
+      {
+        "title": "SRT 자막과 오디오",
+        "body": "외부 SRT 자막을 가져와 0.1초 단위로 싱크를 조절하고 사용 가능한 오디오 및 자막 트랙을 선택하세요."
+      },
+      {
+        "title": "이어서 보기",
+        "body": "컴팩트 보기와 썸네일 보기에서 시청 중인 동영상의 진행 표시를 확인할 수 있습니다. 재생 기록은 기기에 저장됩니다."
+      },
+      {
+        "title": "재생 속도와 취침 타이머",
+        "body": "0.5배~2배 속도, 길게 눌러 임시 2배속, 화면 맞춤 모드, 15·30·60분 또는 동영상 종료 시 취침 타이머를 제공합니다."
+      },
+      {
+        "title": "지원 형식",
+        "body": "iOS 17 및 iPadOS 17 이상. 호환되는 MP4, MOV, M4V 파일을 재생하며 코덱 지원은 기기에 따라 다릅니다. MKV, AVI, WebM 및 네트워크 스트리밍은 지원을 보장하지 않습니다."
+      }
+    ]
+  },
+  "es": {
+    "h1": "Sin anuncios. Solo tus vídeos.",
+    "lead": "Kinest es un reproductor gratuito de vídeos locales para iPhone y iPad, sin anuncios, cuenta ni suscripción. Abre archivos compatibles MP4, MOV y M4V desde Archivos, busca en carpetas, sincroniza subtítulos SRT y continúa donde lo dejaste.",
+    "app_store": "Descargar en el App Store",
+    "features": [
+      {
+        "title": "Vídeos sin conexión y sin anuncios",
+        "body": "Reproduce vídeos disponibles localmente sin conexión a internet. Los archivos en la nube pueden necesitar una conexión para descargarse o abrirse."
+      },
+      {
+        "title": "Busca en tus carpetas",
+        "body": "Añade carpetas existentes, busca nombres de archivo en subcarpetas, desplázate rápidamente por bibliotecas grandes y filtra por estado de reproducción."
+      },
+      {
+        "title": "Subtítulos SRT y audio",
+        "body": "Importa SRT externos, ajusta su sincronización en pasos de 0,1 segundos y selecciona las pistas de audio y subtítulos disponibles."
+      },
+      {
+        "title": "Continúa donde lo dejaste",
+        "body": "Las vistas Compacta y Miniaturas muestran una barra de progreso en los vídeos sin terminar. El historial se conserva localmente."
+      },
+      {
+        "title": "Velocidad y temporizador",
+        "body": "Velocidad de 0,5× a 2×, mantener pulsado para 2× temporal, modos de ajuste de pantalla y temporizador de 15, 30, 60 minutos o hasta el final."
+      },
+      {
+        "title": "Formatos compatibles",
+        "body": "iOS 17 y iPadOS 17 o posteriores. Archivos MP4, MOV y M4V compatibles; depende de los códecs del dispositivo. No se garantiza MKV, AVI, WebM ni transmisión en red."
+      }
+    ]
+  },
+  "pt-br": {
+    "h1": "Sem anúncios. Só seus vídeos.",
+    "lead": "Kinest é um player gratuito de vídeos locais para iPhone e iPad, sem anúncios, conta ou assinatura. Abra arquivos MP4, MOV e M4V compatíveis no app Arquivos, pesquise pastas, sincronize legendas SRT e continue de onde parou.",
+    "app_store": "Baixar na App Store",
+    "features": [
+      {
+        "title": "Assista offline, sem anúncios",
+        "body": "Reproduza vídeos disponíveis localmente sem internet. Arquivos na nuvem podem exigir conexão para acesso ou download."
+      },
+      {
+        "title": "Pesquise suas pastas",
+        "body": "Adicione pastas existentes, pesquise nomes de arquivos em subpastas, percorra bibliotecas grandes rapidamente e filtre por status de visualização."
+      },
+      {
+        "title": "Legendas SRT e áudio",
+        "body": "Importe legendas SRT externas, ajuste a sincronização em intervalos de 0,1 segundo e escolha faixas de áudio e legendas disponíveis."
+      },
+      {
+        "title": "Continue de onde parou",
+        "body": "Os modos Compacto e Miniaturas exibem uma barra de progresso nos vídeos não concluídos. O histórico fica no dispositivo."
+      },
+      {
+        "title": "Velocidade e timer",
+        "body": "Velocidade de 0,5× a 2×, mantenha pressionado para 2× temporário, modos de ajuste de tela e timer de 15, 30, 60 minutos ou até o fim do vídeo."
+      },
+      {
+        "title": "Formatos compatíveis",
+        "body": "iOS 17 e iPadOS 17 ou posteriores. MP4, MOV e M4V compatíveis; depende dos codecs do dispositivo. Não há garantia de suporte a MKV, AVI, WebM ou streaming em rede."
+      }
+    ]
+  }
+}

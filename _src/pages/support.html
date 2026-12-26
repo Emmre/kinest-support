@@ -1,0 +1,43 @@
+<main class="container support-page" id="content">
+  <section class="document-intro">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{base}}">Home</a><span aria-hidden="true">/</span><span aria-current="page">Support</span></nav>
+    <h1>Kinest Support</h1>
+    <p class="intro">Having trouble playing a video, finding a file or displaying subtitles? Start with these fixes or contact us directly.</p>
+  </section>
+  <div class="support-layout">
+    <section class="troubleshooting" aria-labelledby="troubleshooting">
+      <h2 id="troubleshooting">Troubleshooting</h2>
+      <details open><summary>My video won't play</summary><p>Kinest plays compatible MP4, MOV and M4V files using Apple's native media frameworks. A supported filename extension alone does not guarantee codec compatibility. Confirm the file is available locally, try another compatible file, and check that it plays in Files.</p><a href="{{base}}guides/local-video-files/">Supported local video files</a></details>
+      <details><summary>A video or folder is missing</summary><p>Check that the original item still exists in Files, that the storage provider has made it available to your device, and that Kinest has access to the folder. Cloud files may need to be downloaded before offline playback.</p></details>
+      <details><summary>My subtitles are missing or out of sync</summary><p>Make sure subtitles are enabled, the external file is a valid SRT, and its text encoding is supported. Select the imported SRT track, then open Player Settings &gt; Subtitle Sync if the timing needs adjustment.</p><a href="{{base}}guides/srt-subtitles-sync/">SRT subtitle help</a></details>
+      <details><summary>The video is not resuming where I expected</summary><p>Check the watch status and your configured resume behavior. The blue strip in the library is a relative progress cue, not an exact elapsed-time label. Playback history is stored locally.</p><a href="{{base}}guides/resume-video-playback/">Resume playback guide</a></details>
+      <details><summary>Does Kinest support streaming or other formats?</summary><p>Kinest is for compatible local videos on iPhone and iPad. It does not claim support for MKV, AVI, WebM or network streaming. Device and codec compatibility matter.</p></details>
+      <p class="help-note">Looking for instructions rather than a fix? <a href="{{base}}guides/">Browse the Kinest guides</a>.</p>
+    </section>
+    <aside class="support-contact" id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact support</h2>
+      <p>Tell us what happened. Your device model and iOS or iPadOS version can help us investigate.</p>
+      <form id="support-form" action="mailto:emreesrc@gmail.com?subject=%5BKinest%20Website%5D%20Support" method="post" enctype="text/plain">
+        <label for="topic">Issue type</label>
+        <select id="topic" name="topic" required>
+          <option value="">Choose a topic</option>
+          <option>Video playback</option>
+          <option>Files or folders</option>
+          <option>Subtitles</option>
+          <option>Feedback or feature request</option>
+          <option>Other</option>
+        </select>
+        <label for="device">Device and OS version <span>(optional)</span></label>
+        <input id="device" name="device" type="text" maxlength="120" placeholder="iPhone, iOS version">
+        <label for="message">What happened?</label>
+        <textarea id="message" name="message" rows="5" maxlength="2000" required placeholder="Describe the issue and how we can reproduce it."></textarea>
+        <p class="field-hint">Please don't include private media or sensitive information. This form opens your email app; nothing is sent until you send the message.</p>
+        <button class="button primary" type="submit">Open email draft <span aria-hidden="true">↗</span></button>
+      </form>
+      <p id="support-status" class="field-hint" role="status" aria-live="polite"></p>
+      <a class="direct-contact" href="mailto:emreesrc@gmail.com?subject=%5BKinest%20Website%5D%20Support">Email us directly</a>
+      <p class="field-hint"><a href="{{base}}privacy/">Privacy policy</a> explains how support correspondence is handled.</p>
+      <noscript><style>#support-form{display:none}</style><p>JavaScript is off. Use the email link above to contact us.</p></noscript>
+    </aside>
+  </div>
+</main>

@@ -17,23 +17,23 @@ Features: recursive filename search, fast scrolling, watch-status filters, Date 
 
 ## Guides
 
-- [Ad-free offline playback](https://emmre.github.io/kinest-support/ad-free-offline-video-player.html): Watch your own MP4, MOV and M4V files offline on iPhone and iPad with Kinest, a free video player with no ads, account or subscription.
-- [MP4, MOV & M4V files](https://emmre.github.io/kinest-support/local-video-files.html): Open compatible local video files from the iOS Files app without duplicating them, or add folders to the Kinest library.
-- [SRT subtitles & sync](https://emmre.github.io/kinest-support/srt-subtitles-sync.html): Import an external .srt subtitle in Kinest and adjust subtitle timing earlier or later in 0.1-second steps.
-- [Search large video folders](https://emmre.github.io/kinest-support/search-video-folders.html): Find videos by filename across folders and subfolders, fast-scroll large libraries, and sort or filter videos on iPhone and iPad.
-- [Resume unfinished videos](https://emmre.github.io/kinest-support/resume-video-playback.html): See a blue progress bar in Kinest's Compact and Thumbnails library views and resume local videos where you left off.
-- [Playback speed & sleep timer](https://emmre.github.io/kinest-support/playback-speed-sleep-timer.html): Use Kinest's 0.5× to 2× playback speed, temporary 2× hold, and 15/30/60-minute or end-of-video sleep timer.
+- [Ad-free offline playback](https://emmre.github.io/kinest-support/guides/ad-free-offline-video-player/): Watch your own MP4, MOV and M4V files offline on iPhone and iPad with Kinest, a free video player with no ads, account or subscription.
+- [MP4, MOV & M4V files](https://emmre.github.io/kinest-support/guides/local-video-files/): Open compatible local video files from the iOS Files app without duplicating them, or add folders to the Kinest library.
+- [SRT subtitles & sync](https://emmre.github.io/kinest-support/guides/srt-subtitles-sync/): Import an external .srt subtitle in Kinest and adjust subtitle timing earlier or later in 0.1-second steps.
+- [Search large video folders](https://emmre.github.io/kinest-support/guides/search-video-folders/): Find videos by filename across folders and subfolders, fast-scroll large libraries, and sort or filter videos on iPhone and iPad.
+- [Resume unfinished videos](https://emmre.github.io/kinest-support/guides/resume-video-playback/): See a blue progress bar in Kinest's Compact and Thumbnails library views and resume local videos where you left off.
+- [Playback speed & sleep timer](https://emmre.github.io/kinest-support/guides/playback-speed-sleep-timer/): Use Kinest's 0.5× to 2× playback speed, temporary 2× hold, and 15/30/60-minute or end-of-video sleep timer.
 
 ## Support and privacy
 
-- [Support](https://emmre.github.io/kinest-support/support.html): troubleshooting and contact.
-- [Privacy Policy](https://emmre.github.io/kinest-support/privacy.html): data handling.
+- [Support](https://emmre.github.io/kinest-support/support/): troubleshooting and contact.
+- [Privacy Policy](https://emmre.github.io/kinest-support/privacy/): data handling.
 
 ## Languages
 
 - [English](https://emmre.github.io/kinest-support/)
-- [Türkçe](https://emmre.github.io/kinest-support/tr.html)
-- [日本語](https://emmre.github.io/kinest-support/ja.html)
-- [한국어](https://emmre.github.io/kinest-support/ko.html)
-- [Español](https://emmre.github.io/kinest-support/es.html)
-- [Português (Brasil)](https://emmre.github.io/kinest-support/pt-br.html)
+- [Türkçe](https://emmre.github.io/kinest-support/tr/)
+- [日本語](https://emmre.github.io/kinest-support/ja/)
+- [한국어](https://emmre.github.io/kinest-support/ko/)
+- [Español](https://emmre.github.io/kinest-support/es/)
+- [Português (Brasil)](https://emmre.github.io/kinest-support/pt-br/)

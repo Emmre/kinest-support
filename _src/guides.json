@@ -1,0 +1,44 @@
+[
+  {
+    "key": "ad-free-offline-video-player",
+    "route": "guides/ad-free-offline-video-player/",
+    "title": "Watch offline without ads",
+    "description": "Everything you need to play your own videos offline on an iPhone or iPad.",
+    "heading": "How to watch local videos on iPhone or iPad without ads"
+  },
+  {
+    "key": "local-video-files",
+    "route": "guides/local-video-files/",
+    "title": "Open MP4, MOV & M4V",
+    "description": "Work directly with compatible files in the Files app.",
+    "heading": "How to play MP4, MOV and M4V files from Files on iPhone"
+  },
+  {
+    "key": "resume-video-playback",
+    "route": "guides/resume-video-playback/",
+    "title": "Resume unfinished videos",
+    "description": "Recognize unfinished videos and continue where you left off.",
+    "heading": "Resume unfinished videos on iPhone and iPad"
+  },
+  {
+    "key": "search-video-folders",
+    "route": "guides/search-video-folders/",
+    "title": "Search large video folders",
+    "description": "Find matching filenames across folders and subfolders.",
+    "heading": "How to search and fast-scroll large video folders on iPad"
+  },
+  {
+    "key": "srt-subtitles-sync",
+    "route": "guides/srt-subtitles-sync/",
+    "title": "Sync SRT subtitles",
+    "description": "Adjust external SRT subtitle timing earlier or later.",
+    "heading": "How to add and sync SRT subtitles on iPhone and iPad"
+  },
+  {
+    "key": "playback-speed-sleep-timer",
+    "route": "guides/playback-speed-sleep-timer/",
+    "title": "Playback speed & sleep timer",
+    "description": "Watch at your pace and stop playback automatically.",
+    "heading": "How to change video playback speed and set a sleep timer on iPhone"
+  }
+]

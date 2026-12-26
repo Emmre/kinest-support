@@ -1,0 +1,345 @@
+{
+  "index": {
+    "route": "",
+    "lang": "en",
+    "title": "Kinest – Free Ad-Free Video Player for iPhone & iPad",
+    "description": "Kinest: free, ad-free offline video player for iPhone and iPad. Play MP4, MOV and M4V, search folders, sync SRT and resume. No account or subscription.",
+    "og_description": "Kinest is a free, ad-free offline video player for iPhone and iPad. Play local MP4, MOV and M4V, search folders, sync SRT subtitles and resume videos. No account or subscription.",
+    "image": "assets/kinest-ad-free-social.jpg",
+    "lastmod": "2026-12-26",
+    "kind": "landing"
+  },
+  "tr": {
+    "route": "tr/",
+    "lang": "tr",
+    "title": "Kinest – iPhone ve iPad için ücretsiz, reklamsız video oynatıcı",
+    "description": "Kinest, iPhone ve iPad için ücretsiz, reklamsız çevrimdışı video oynatıcı. MP4, MOV ve M4V aç, klasörlerde ara, SRT altyazı ekle ve kaldığın yerden izle.",
+    "og_description": "Kinest, iPhone ve iPad için ücretsiz, reklamsız ve hesap gerektirmeyen bir çevrimdışı video oynatıcıdır. Uyumlu MP4, MOV ve M4V dosyalarını Dosyalar uygulamasından aç; klasörlerde ara, SRT altyazıları ekle ve kaldığın yerden devam et.",
+    "image": "assets/kinest-ad-free-social.jpg",
+    "lastmod": "2026-12-26",
+    "kind": "landing"
+  },
+  "ja": {
+    "route": "ja/",
+    "lang": "ja",
+    "title": "Kinest – iPhone・iPad向け無料の広告なしオフライン動画プレーヤー",
+    "description": "KinestはiPhone・iPadでローカル動画を再生できる無料の動画プレーヤーです。広告、アカウント登録、サブスクリプションは不要。対応するMP4、MOV、M4Vを「ファイル」から開き、フォルダ検索、SRT字幕、続きからの再生を利用できます。",
+    "og_description": "KinestはiPhone・iPadでローカル動画を再生できる無料の動画プレーヤーです。広告、アカウント登録、サブスクリプションは不要。対応するMP4、MOV、M4Vを「ファイル」から開き、フォルダ検索、SRT字幕、続きからの再生を利用できます。",
+    "image": "assets/kinest-ad-free-social.jpg",
+    "lastmod": "2026-12-26",
+    "kind": "landing"
+  },
+  "ko": {
+    "route": "ko/",
+    "lang": "ko",
+    "title": "Kinest – iPhone·iPad용 무료 광고 없는 오프라인 동영상 플레이어",
+    "description": "Kinest는 iPhone 및 iPad에서 로컬 동영상을 재생하는 무료 앱입니다. 광고, 계정, 구독 없이 파일 앱에서 호환되는 MP4, MOV, M4V 동영상을 열고 폴더를 검색하거나 SRT 자막을 추가하고 이어서 볼 수 있습니다.",
+    "og_description": "Kinest는 iPhone 및 iPad에서 로컬 동영상을 재생하는 무료 앱입니다. 광고, 계정, 구독 없이 파일 앱에서 호환되는 MP4, MOV, M4V 동영상을 열고 폴더를 검색하거나 SRT 자막을 추가하고 이어서 볼 수 있습니다.",
+    "image": "assets/kinest-ad-free-social.jpg",
+    "lastmod": "2026-12-26",
+    "kind": "landing"
+  },
+  "es": {
+    "route": "es/",
+    "lang": "es",
+    "title": "Kinest – Reproductor de vídeo gratis, sin anuncios y sin conexión para iPhone y iPad",
+    "description": "Kinest: reproductor de vídeo gratis, sin anuncios y sin conexión para iPhone y iPad. Reproduce MP4, MOV y M4V, sincroniza SRT y retoma tus vídeos.",
+    "og_description": "Kinest es un reproductor gratuito de vídeos locales para iPhone y iPad, sin anuncios, cuenta ni suscripción. Abre archivos compatibles MP4, MOV y M4V desde Archivos, busca en carpetas, sincroniza subtítulos SRT y continúa donde lo dejaste.",
+    "image": "assets/kinest-ad-free-social.jpg",
+    "lastmod": "2026-12-26",
+    "kind": "landing"
+  },
+  "pt-br": {
+    "route": "pt-br/",
+    "lang": "pt-BR",
+    "title": "Kinest – Player de vídeo gratuito, sem anúncios e offline para iPhone e iPad",
+    "description": "Kinest: player de vídeo gratuito, sem anúncios e offline para iPhone e iPad. Reproduza MP4, MOV e M4V, sincronize legendas SRT e retome seus vídeos.",
+    "og_description": "Kinest é um player gratuito de vídeos locais para iPhone e iPad, sem anúncios, conta ou assinatura. Abra arquivos MP4, MOV e M4V compatíveis no app Arquivos, pesquise pastas, sincronize legendas SRT e continue de onde parou.",
+    "image": "assets/kinest-ad-free-social.jpg",
+    "lastmod": "2026-12-26",
+    "kind": "landing"
+  },
+  "ad-free-offline-video-player": {
+    "route": "guides/ad-free-offline-video-player/",
+    "lang": "en",
+    "title": "How to watch local videos on iPhone or iPad without ads | Kinest",
+    "description": "Watch your own MP4, MOV and M4V files offline on iPhone and iPad with Kinest, a free video player with no ads, account or subscription.",
+    "og_description": "Watch your own MP4, MOV and M4V files offline on iPhone and iPad with Kinest, a free video player with no ads, account or subscription.",
+    "image": "assets/kinest-offline-playback.webp",
+    "lastmod": "2026-12-26",
+    "kind": "article",
+    "heading": "How to watch local videos on iPhone or iPad without ads",
+    "lead": "Kinest is a free ad-free video player for iPhone and iPad. It plays compatible videos you already have in Files, without a Kinest account, subscription, or internet connection for locally available files.",
+    "toc": [
+      {
+        "id": "before-you-go-offline",
+        "label": "Before you go offline"
+      },
+      {
+        "id": "play-a-local-video",
+        "label": "Play a local video"
+      },
+      {
+        "id": "what-makes-kinest-ad-free",
+        "label": "What makes Kinest ad-free?"
+      }
+    ],
+    "image_alt": "Kinest video player playing a locally stored coastal video",
+    "image_width": 667,
+    "image_height": 1450,
+    "image_caption": "Kinest video player playing a locally stored coastal video. Actual Kinest interface.",
+    "related": [
+      "guides/local-video-files/",
+      "guides/srt-subtitles-sync/"
+    ]
+  },
+  "local-video-files": {
+    "route": "guides/local-video-files/",
+    "lang": "en",
+    "title": "How to play MP4, MOV and M4V files from Files on iPhone | Kinest",
+    "description": "Open compatible local video files from the iOS Files app without duplicating them, or add folders to the Kinest library.",
+    "og_description": "Open compatible local video files from the iOS Files app without duplicating them, or add folders to the Kinest library.",
+    "image": "assets/kinest-library-current.webp",
+    "lastmod": "2026-12-26",
+    "kind": "article",
+    "heading": "How to play MP4, MOV and M4V files from Files on iPhone",
+    "lead": "Kinest uses Apple's AVPlayer and AVFoundation for compatible MP4, MOV and M4V files. Use the native Files picker to open a file once or add existing folders to a reusable library on iPhone or iPad.",
+    "toc": [
+      {
+        "id": "open-a-single-file-without-building-a-library",
+        "label": "Open a single file without building a library"
+      },
+      {
+        "id": "add-a-folder-without-copying-the-videos",
+        "label": "Add a folder without copying the videos"
+      },
+      {
+        "id": "why-a-video-might-not-play",
+        "label": "Why a video might not play"
+      }
+    ],
+    "image_alt": "Kinest library showing an unfinished video with a blue progress bar",
+    "image_width": 667,
+    "image_height": 1450,
+    "image_caption": "Kinest library showing an unfinished video with a blue progress bar. Actual Kinest interface.",
+    "related": [
+      "guides/ad-free-offline-video-player/",
+      "guides/search-video-folders/"
+    ]
+  },
+  "resume-video-playback": {
+    "route": "guides/resume-video-playback/",
+    "lang": "en",
+    "title": "How to resume unfinished videos and see watch progress on iPhone | Kinest",
+    "description": "See a blue progress bar in Kinest's Compact and Thumbnails library views and resume local videos where you left off.",
+    "og_description": "See a blue progress bar in Kinest's Compact and Thumbnails library views and resume local videos where you left off.",
+    "image": "assets/kinest-library-current.webp",
+    "lastmod": "2026-12-26",
+    "kind": "article",
+    "heading": "Resume unfinished videos on iPhone and iPad",
+    "lead": "Kinest saves playback history locally so you can return to unfinished videos. Both Compact and Thumbnails views show a blue progress strip beneath an unfinished video's icon or image.",
+    "toc": [
+      {
+        "id": "recognize-unfinished-videos",
+        "label": "Recognize unfinished videos"
+      },
+      {
+        "id": "manage-video-watch-status",
+        "label": "Manage video watch status"
+      },
+      {
+        "id": "what-the-progress-bar-does-and-does-not-show",
+        "label": "What the progress bar does and does not show"
+      }
+    ],
+    "image_alt": "Kinest library showing an unfinished video with a blue progress bar",
+    "image_width": 667,
+    "image_height": 1450,
+    "image_caption": "Kinest library showing an unfinished video with a blue progress bar. Actual Kinest interface.",
+    "related": [
+      "guides/search-video-folders/",
+      "guides/playback-speed-sleep-timer/"
+    ]
+  },
+  "search-video-folders": {
+    "route": "guides/search-video-folders/",
+    "lang": "en",
+    "title": "How to search and fast-scroll large video folders on iPad | Kinest",
+    "description": "Find videos by filename across folders and subfolders, fast-scroll large libraries, and sort or filter videos on iPhone and iPad.",
+    "og_description": "Find videos by filename across folders and subfolders, fast-scroll large libraries, and sort or filter videos on iPhone and iPad.",
+    "image": "assets/kinest-ipad-search.webp",
+    "lastmod": "2026-12-26",
+    "kind": "article",
+    "heading": "How to search and fast-scroll large video folders on iPad",
+    "lead": "Kinest helps you find a video buried in folders without changing your file organization. Filename search covers accessible subfolders. A fast-scroll handle makes long lists easier to navigate.",
+    "toc": [
+      {
+        "id": "search-a-folder-or-the-whole-library",
+        "label": "Search a folder or the whole library"
+      },
+      {
+        "id": "move-through-large-collections",
+        "label": "Move through large collections"
+      },
+      {
+        "id": "sort-or-filter-by-watch-state",
+        "label": "Sort or filter by watch state"
+      }
+    ],
+    "image_alt": "Kinest search results on iPad with relative folder paths",
+    "image_width": 850,
+    "image_height": 1133,
+    "image_caption": "Kinest search results on iPad with relative folder paths. Actual Kinest interface.",
+    "related": [
+      "guides/local-video-files/",
+      "guides/resume-video-playback/"
+    ]
+  },
+  "srt-subtitles-sync": {
+    "route": "guides/srt-subtitles-sync/",
+    "lang": "en",
+    "title": "How to add and sync SRT subtitles on iPhone and iPad | Kinest",
+    "description": "Import an external .srt subtitle in Kinest and adjust subtitle timing earlier or later in 0.1-second steps.",
+    "og_description": "Import an external .srt subtitle in Kinest and adjust subtitle timing earlier or later in 0.1-second steps.",
+    "image": "assets/kinest-srt-sync.webp",
+    "lastmod": "2026-12-26",
+    "kind": "article",
+    "heading": "How to add and sync SRT subtitles on iPhone and iPad",
+    "lead": "Kinest supports external SRT subtitles for compatible local videos. You can shift the selected external subtitle earlier or later without editing the original SRT file.",
+    "toc": [
+      {
+        "id": "import-an-external-srt-file",
+        "label": "Import an external SRT file"
+      },
+      {
+        "id": "adjust-subtitle-timing",
+        "label": "Adjust subtitle timing"
+      },
+      {
+        "id": "troubleshooting",
+        "label": "Troubleshooting"
+      }
+    ],
+    "image_alt": "Kinest Subtitle Sync controls for an external SRT track",
+    "image_width": 667,
+    "image_height": 1450,
+    "image_caption": "Kinest Subtitle Sync controls for an external SRT track. Actual Kinest interface.",
+    "related": [
+      "guides/local-video-files/",
+      "guides/playback-speed-sleep-timer/"
+    ]
+  },
+  "playback-speed-sleep-timer": {
+    "route": "guides/playback-speed-sleep-timer/",
+    "lang": "en",
+    "title": "How to change video playback speed and set a sleep timer on iPhone | Kinest",
+    "description": "Use Kinest's 0.5× to 2× playback speed, temporary 2× hold, and 15/30/60-minute or end-of-video sleep timer.",
+    "og_description": "Use Kinest's 0.5× to 2× playback speed, temporary 2× hold, and 15/30/60-minute or end-of-video sleep timer.",
+    "image": "assets/kinest-player-settings.webp",
+    "lastmod": "2026-12-26",
+    "kind": "article",
+    "heading": "How to change video playback speed and set a sleep timer on iPhone",
+    "lead": "Kinest provides playback speed options from 0.5× to 2× and a sleep timer for your current playback session. Both live in the player's gear menu on iPhone and iPad.",
+    "toc": [
+      {
+        "id": "change-the-speed",
+        "label": "Change the speed"
+      },
+      {
+        "id": "set-a-sleep-timer",
+        "label": "Set a sleep timer"
+      },
+      {
+        "id": "other-useful-playback-controls",
+        "label": "Other useful playback controls"
+      }
+    ],
+    "image_alt": "Kinest player settings showing playback speed and sleep timer",
+    "image_width": 667,
+    "image_height": 1450,
+    "image_caption": "Kinest player settings showing playback speed and sleep timer. Actual Kinest interface.",
+    "related": [
+      "guides/srt-subtitles-sync/",
+      "guides/resume-video-playback/"
+    ]
+  },
+  "guides": {
+    "route": "guides/",
+    "lang": "en",
+    "title": "Kinest Guides – iPhone & iPad Video Player Help",
+    "description": "Practical Kinest guides for offline playback, local Files, SRT subtitles, folder search, progress, playback speed and sleep timer.",
+    "og_description": "Practical Kinest guides for offline playback, local Files, SRT subtitles, folder search, progress, playback speed and sleep timer.",
+    "image": "assets/kinest-ad-free-social.jpg",
+    "lastmod": "2026-12-26",
+    "kind": "guides",
+    "heading": "Kinest video player guides"
+  },
+  "support": {
+    "route": "support/",
+    "lang": "en",
+    "title": "Kinest Support – Troubleshoot Local Video Playback",
+    "description": "Troubleshoot Kinest on iPhone and iPad: compatible video formats, missing files, SRT subtitles and playback issues. Contact Kinest support by email.",
+    "og_description": "Get help with Kinest: open local videos, manage folders, import SRT subtitles, and troubleshoot iPhone and iPad playback.",
+    "image": "assets/kinest-ad-free-social.jpg",
+    "lastmod": "2026-12-26",
+    "kind": "support",
+    "heading": "Kinest Support"
+  },
+  "privacy": {
+    "route": "privacy/",
+    "lang": "en",
+    "title": "Privacy Policy — Kinest",
+    "description": "Read the Kinest Privacy Policy: how local video files, subtitles, playback history and support email information are handled on iPhone and iPad.",
+    "og_description": "Read how Kinest protects your privacy while playing local videos on iPhone and iPad.",
+    "image": "assets/kinest-ad-free-social.jpg",
+    "lastmod": "2026-12-26",
+    "kind": "privacy",
+    "toc": [
+      {
+        "id": "1-information-handled-by-kinest",
+        "label": "1. Information handled by Kinest"
+      },
+      {
+        "id": "2-information-you-provide-when-contacting-us",
+        "label": "2. Information you provide when contacting us"
+      },
+      {
+        "id": "3-third-party-services",
+        "label": "3. Third-party services"
+      },
+      {
+        "id": "4-data-storage-and-retention",
+        "label": "4. Data storage and retention"
+      },
+      {
+        "id": "5-legal-bases-for-processing",
+        "label": "5. Legal bases for processing"
+      },
+      {
+        "id": "6-security",
+        "label": "6. Security"
+      },
+      {
+        "id": "7-your-privacy-rights",
+        "label": "7. Your privacy rights"
+      },
+      {
+        "id": "8-children-s-privacy",
+        "label": "8. Children's privacy"
+      },
+      {
+        "id": "9-international-data-processing",
+        "label": "9. International data processing"
+      },
+      {
+        "id": "10-changes-to-this-privacy-policy",
+        "label": "10. Changes to this Privacy Policy"
+      },
+      {
+        "id": "11-contact-us",
+        "label": "11. Contact us"
+      }
+    ],
+    "heading": "Privacy Policy"
+  }
+}

@@ -1,98 +1,162 @@
-"""Offline site integrity checks; no network, dependency or CI required."""
+"""Deterministic source/output, links, redirects, markup and schema checks."""
 from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import urljoin, urlparse, unquote
-import re,json,xml.etree.ElementTree as ET
-from sync_release import render
-from hashlib import sha256
-ROOT=Path(__file__).resolve().parents[1]
-BASE="https://emmre.github.io/kinest-support/"
-LANGS={"en":"","tr":"tr.html","ja":"ja.html","ko":"ko.html","es":"es.html","pt-BR":"pt-br.html","x-default":""}
+from urllib.parse import urljoin, urlsplit, unquote
+import json
+import re
+import xml.etree.ElementTree as ET
+from build_site import ROOT, BASE, SITE, PAGES, LANG_ROUTES, LEGACY, RELEASE, build, fingerprint
+
+
 class Page(HTMLParser):
-    def __init__(self):
-        super().__init__(convert_charrefs=True); self.title=""; self.title_on=False
-        self.lang=""; self.meta={}; self.ids=[]; self.h1=0; self.links=[]; self.canon=[]; self.alt={}; self.ld=[];self.in_ld=False;self.buf="";self.images=[];self.questions=[];self.in_summary=False
-    def handle_starttag(self,tag,attrs):
-        d=dict(attrs)
-        if tag=="html":self.lang=d.get("lang","")
-        if tag=="title":self.title_on=True
-        if tag=="h1":self.h1+=1
-        if "id" in d:self.ids.append(d["id"])
-        if tag=="meta" and "name" in d:self.meta[d["name"].lower()]=d.get("content","")
-        if tag=="link":
-            if d.get("rel")=="canonical":self.canon.append(d.get("href",""))
-            if d.get("rel")=="alternate" and d.get("hreflang"):self.alt[d["hreflang"]]=d.get("href","")
-        if tag=="script" and d.get("type")=="application/ld+json":self.in_ld=True;self.buf=""
-        if tag=="summary":self.in_summary=True;self.questions.append("")
-        if tag in {"a","link","img","script"}:
-            v=d.get("href") or d.get("src")
-            if v:self.links.append(v)
-        if tag=="img":self.images.append(d)
-    def handle_data(self,s):
-        if self.title_on:self.title+=s
-        if self.in_ld:self.buf+=s
-        if self.in_summary:self.questions[-1]+=s
-    def handle_endtag(self,tag):
-        if tag=="title":self.title_on=False
-        if tag=="script" and self.in_ld:self.ld.append(json.loads(self.buf));self.in_ld=False
-        if tag=="summary":self.in_summary=False
-render(check=True)
-pages={}
-for file in sorted(ROOT.glob("*.html")):
-    # Search Console ownership-verification file is deliberately not a product page.
-    if re.fullmatch(r"google[0-9a-f]+\.html",file.name):
-        assert file.read_text().strip()=="google-site-verification: "+file.name
-        continue
-    parsed=Page();parsed.feed(file.read_text());pages[file.name]=parsed
-def site_url(name):return BASE+("" if name=="index.html" else name)
-def check_ref(ref,source):
-    full=urljoin(site_url(source),ref);u=urlparse(full)
-    if not full.startswith(BASE):return False
-    path=unquote(u.path[len(urlparse(BASE).path):]) or "index.html"
-    if path.endswith("/"):path+="index.html"
-    assert (ROOT/path).is_file(),f"{source}: broken {ref}"
-    if u.fragment and path in pages:assert u.fragment in pages[path].ids,f"{source}: broken anchor {ref}"
-    return True
-titles=Counter()
-descs=Counter()
-links=0
-schema_count=0
-css_version=sha256((ROOT/"style.css").read_bytes()).hexdigest()[:12]
-for name,p in pages.items():
-    assert "style.css?v="+css_version in p.links,(name,"stylesheet cache key stale")
-    assert p.h1==1,(name,p.h1);assert p.lang,(name,"no lang")
-    assert p.title.strip() and p.meta.get("description"),(name,"no title or description")
-    assert p.canon==[site_url(name)],(name,p.canon)
-    assert len(set(p.ids))==len(p.ids),(name,"duplicate id")
-    assert "noindex" not in p.meta.get("robots",""),name
-    titles[p.title]+=1;descs[p.meta["description"]]+=1
-    for ref in p.links:links+=check_ref(ref,name)
-    for img in p.images:assert "alt" in img,(name,img)
-    for obj in p.ld:
-        schema_count+=1
-        assert obj.get("@context")=="https://schema.org",(name,obj)
-        if obj.get("@type")=="FAQPage":
-            qs=[x["name"] for x in obj["mainEntity"]]
-            assert qs==p.questions,(name,"FAQ schema not visible")
-        assert "aggregateRating" not in obj,(name,"do not add unverified ratings")
-assert all(x==1 for x in titles.values()),titles
-assert all(x==1 for x in descs.values()),descs
-expected={lang:BASE+path for lang,path in LANGS.items()}
-for lang,path in LANGS.items():
-    if lang=="x-default":continue
-    p=pages[path or "index.html"];assert p.lang==lang,(lang,p.lang)
-    assert p.alt==expected,(lang,p.alt)
-ns={"s":"http://www.sitemaps.org/schemas/sitemap/0.9","x":"http://www.w3.org/1999/xhtml"}
-urls=ET.parse(ROOT/"sitemap.xml").getroot().findall("s:url",ns)
-locs=[u.find("s:loc",ns).text for u in urls]
-assert len(locs)==len(set(locs))
-assert set(locs)=={site_url(name) for name in pages},(locs,list(pages))
-for u in urls:
-    loc=u.find("s:loc",ns).text
-    if loc in expected.values():assert {x.get("hreflang"):x.get("href") for x in u.findall("x:link",ns)}==expected,loc
-for ref in re.findall(r"\]\(([^)]+)\)",(ROOT/"llms.txt").read_text()):
-    check_ref(ref,"index.html")
-assert (ROOT/"llms.txt").read_text().startswith("# Kinest\n")
-assert "Sitemap: "+BASE+"sitemap.xml" in (ROOT/"robots.txt").read_text()
-print(f"Verified {len(pages)} canonical HTML pages, {links} internal references, {schema_count} JSON-LD objects, {len(locs)} sitemap URLs and reciprocal hreflang for 6 locales.")
+    def __init__(self, text):
+        super().__init__(convert_charrefs=True)
+        self.lang = ""
+        self.title = ""
+        self.title_on = False
+        self.meta = {}
+        self.http_equiv = {}
+        self.ids = []
+        self.counts = Counter()
+        self.links = []
+        self.canon = []
+        self.alternates = {}
+        self.schemas = []
+        self.images = []
+        self.forms = []
+        self.script_paths = []
+        self.ld = False
+        self.buffer = ""
+        self.summaries = []
+        self.summary_on = False
+        self.feed(text)
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        self.counts[tag] += 1
+        if tag == "html": self.lang = a.get("lang", "")
+        if tag == "title": self.title_on = True
+        if "id" in a: self.ids.append(a["id"])
+        if tag == "meta":
+            if "name" in a: self.meta[a["name"].lower()] = a.get("content", "")
+            if "http-equiv" in a: self.http_equiv[a["http-equiv"].lower()] = a.get("content", "")
+        if tag == "link":
+            if a.get("rel") == "canonical": self.canon.append(a.get("href", ""))
+            if a.get("rel") == "alternate" and a.get("hreflang"):
+                self.alternates[a["hreflang"]] = a.get("href", "")
+        if tag == "script":
+            if a.get("type") == "application/ld+json": self.ld = True; self.buffer = ""
+            if a.get("src"): self.script_paths.append(a["src"])
+        if tag == "summary": self.summary_on = True; self.summaries.append("")
+        if tag in {"a", "link", "img", "script"}:
+            ref = a.get("href") or a.get("src")
+            if ref: self.links.append(ref)
+        if tag == "img": self.images.append(a)
+        if tag == "form": self.forms.append(a)
+
+    def handle_data(self, data):
+        if self.title_on: self.title += data
+        if self.ld: self.buffer += data
+        if self.summary_on: self.summaries[-1] += data
+
+    def handle_endtag(self, tag):
+        if tag == "title": self.title_on = False
+        if tag == "script" and self.ld:
+            self.schemas.append(json.loads(self.buffer)); self.ld = False
+        if tag == "summary": self.summary_on = False
+
+
+def page_file(route):
+    return route + "index.html"
+
+
+def check():
+    build(check=True)
+    canonical = {page_file(p["route"]): p for p in PAGES.values()}
+    urls = {SITE + p["route"] for p in PAGES.values()}
+    pages = {name:Page((ROOT/name).read_text()) for name in canonical}
+    titles = Counter()
+    descriptions = Counter()
+    links = 0
+    schema_nodes = 0
+    images = 0
+    css = BASE + "/assets/styles/site.css?v=" + fingerprint("assets/styles/site.css")
+    alternates = {code:SITE+route for code,route in {**LANG_ROUTES,"x-default":""}.items()}
+
+    def check_ref(ref, source):
+        nonlocal links
+        full = urljoin(SITE + canonical[source]["route"],ref)
+        parts = urlsplit(full)
+        if not full.startswith(SITE): return
+        rel = unquote(parts.path[len(BASE)+1:]) or "index.html"
+        if rel.endswith("/"): rel += "index.html"
+        assert (ROOT/rel).is_file(), (source,"broken reference",ref)
+        assert rel not in LEGACY, (source,"internal legacy URL",ref)
+        if parts.fragment and rel in pages:
+            # Schema entity fragments aren't href links; only real anchor links checked.
+            assert parts.fragment in pages[rel].ids, (source,"broken fragment",ref)
+        links += 1
+
+    for name,page in pages.items():
+        info=canonical[name]
+        assert page.counts["h1"]==1, (name,"H1 count")
+        for tag in ("header","footer","main"): assert page.counts[tag]==1,(name,"shared layout",tag)
+        assert page.lang==info["lang"],(name,"lang")
+        assert page.title.strip() and page.meta.get("description"), (name,"metadata")
+        assert page.canon==[SITE+info["route"]],(name,"canonical",page.canon)
+        assert "noindex" not in page.meta.get("robots",""),name
+        assert css in page.links,(name,"CSS fingerprint")
+        assert len(page.ids)==len(set(page.ids)),(name,"duplicate ids")
+        assert (page.alternates==alternates if info["kind"]=="landing" else not page.alternates)
+        titles[page.title]+=1;descriptions[page.meta["description"]]+=1
+        for ref in page.links:check_ref(ref,name)
+        for im in page.images:
+            images+=1
+            assert "alt" in im and int(im["width"])>0 and int(im["height"])>0,(name,"image alt/dimensions",im)
+        assert len(page.schemas)==1,(name,"schema")
+        schema=page.schemas[0]
+        assert schema.get("@context")=="https://schema.org" and isinstance(schema.get("@graph"),list)
+        graph=schema["@graph"]; schema_nodes+=len(graph)
+        ids=[node["@id"] for node in graph if "@id" in node]
+        assert len(set(ids))==len(ids),(name,"duplicate schema ids")
+        for node in graph:
+            assert "aggregateRating" not in node and "review" not in node,(name,"unverified rating")
+            if node["@type"]=="FAQPage":
+                assert [q["name"] for q in node["mainEntity"]]==[s for s in page.summaries if s!="Language" and s not in ["English","Türkçe","日本語","한국어","Español","Português (Brasil)"]],(name,"FAQ content mismatch")
+            if node["@type"]=="MobileApplication":
+                assert node["softwareVersion"]==RELEASE and node["offers"]["price"]==0
+                assert node["sameAs"]=="https://apps.apple.com/app/id6828201465"
+        if info["kind"]=="support":
+            assert len(page.forms)==1 and page.forms[0]["action"].startswith("mailto:"), (name,"support form must not transmit to site")
+            assert len(page.script_paths)==1 and page.script_paths[0].startswith(BASE+"/assets/scripts/support.js?")
+        else:
+            assert not page.forms and not page.script_paths,(name,"unexpected runtime script")
+    assert all(n==1 for n in titles.values()),titles
+    assert all(n==1 for n in descriptions.values()),descriptions
+    for file,route in LEGACY.items():
+        p=Page((ROOT/file).read_text())
+        target=SITE+route
+        assert p.canon==[target] and p.http_equiv.get("refresh")=="0;url="+target,(file,"legacy redirect")
+        assert target in p.links,(file,"fallback")
+        assert target in urls,(file,"destination")
+    ns={"s":"http://www.sitemaps.org/schemas/sitemap/0.9","x":"http://www.w3.org/1999/xhtml"}
+    nodes=ET.parse(ROOT/"sitemap.xml").getroot().findall("s:url",ns)
+    locs=[u.find("s:loc",ns).text for u in nodes]
+    assert len(locs)==len(set(locs)) and set(locs)==urls,(locs,urls)
+    for u in nodes:
+        loc=u.find("s:loc",ns).text
+        found={x.get("hreflang"):x.get("href") for x in u.findall("x:link",ns)}
+        assert found==(alternates if loc in alternates.values() else {}),(loc,found)
+        assert re.fullmatch(r"\d{4}-\d{2}-\d{2}",u.find("s:lastmod",ns).text)
+    for ref in re.findall(r"\]\(([^)]+)\)",(ROOT/"llms.txt").read_text()):
+        check_ref(ref,"index.html")
+    assert "Current release: "+RELEASE+"." in (ROOT/"llms.txt").read_text()
+    assert "Sitemap: "+SITE+"sitemap.xml" in (ROOT/"robots.txt").read_text()
+    verification=ROOT/"googlea32b2021a4d5378d.html"
+    assert verification.read_text().strip()=="google-site-verification: "+verification.name
+    assert ET.parse(ROOT/"BingSiteAuth.xml").getroot() is not None
+    print(f"PASS: {len(pages)} canonical pages; {len(LEGACY)} legacy redirects; {links} internal references; {schema_nodes} JSON-LD entities; {images} image checks; sitemap and 6-locale hreflang; ownership files; single release metadata; support mailto.")
+
+if __name__=="__main__":
+    check()

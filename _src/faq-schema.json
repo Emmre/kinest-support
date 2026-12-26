@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is Kinest free and ad-free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Kinest is free to use, contains no ads, and requires no account or subscription."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which video formats can Kinest play?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kinest supports compatible MP4, MOV and M4V video files using Apple's native media frameworks. Playback depends on the codecs supported by your iPhone or iPad. Kinest does not claim MKV, AVI or WebM support."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I watch videos without internet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Locally available videos can play offline. Cloud files may require internet access to download or retrieve."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to copy my videos into Kinest?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Open individual videos from Files, or add existing files and folders as library sources with the native Files picker."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can Kinest find videos inside subfolders?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Kinest searches filenames across accessible folders and subfolders. You can fast-scroll through large libraries and filter Unwatched, In Progress or Watched videos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I adjust external SRT subtitle timing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Select an imported SRT track and open Player Settings > Subtitle Sync to move timing earlier or later in 0.1-second steps."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I change playback speed or set a sleep timer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Set the playback speed between 0.5× and 2×, or press and hold for temporary 2× playback. The sleep timer offers 15, 30, 60 minutes or End of Video."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Kinest collect my videos or playback history?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No account is required. Videos, imported subtitles, playback history and preferences are not uploaded to a Kinest server. See the privacy policy."
+      }
+    }
+  ]
+}
