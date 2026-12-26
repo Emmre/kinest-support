@@ -66,3 +66,7 @@ The English comparisons index and four unique articles target VLC alternatives, 
 - https://developers.google.com/search/docs/specialty/ecommerce/write-high-quality-reviews
 - https://developers.google.com/search/docs/fundamentals/creating-helpful-content
 - https://schema.org/Article
+
+## App Store campaign attribution
+
+The App Store Connect campaign generator produced the public kinest-website link. Every website download button uses this single campaign URL via STORE_CAMPAIGN in scripts/build_site.py. Official App Store citations, llms.txt and schema sameAs/downloadUrl remain clean non-campaign URLs. No scripts, cookies, visitor identifiers, external analytics or SDK were added. Review Analytics → Acquisition → Campaigns; Apple displays a campaign after at least five individual Apple Accounts install through it. Campaign reporting is aggregate and does not count every website click or identify individual users.

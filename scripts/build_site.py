@@ -13,7 +13,7 @@ SOURCE = ROOT / "_src"
 BASE = "/kinest-support"
 ORIGIN = "https://emmre.github.io"
 SITE = ORIGIN + BASE + "/"
-STORE = "https://apps.apple.com/app/id6828201465"
+STORE_CAMPAIGN = "https://apps.apple.com/app/apple-store/id6828201465?pt=129689603&ct=kinest-website&mt=8"
 EMAIL = "emreesrc@gmail.com"
 CONTEXT = "https://schema.org"
 SITE_ID = SITE + "#website"
@@ -65,7 +65,7 @@ def link(route, label, css="", current=False):
 
 
 def app_button(label):
-    return f'<a class="button primary" href="{STORE}">{e(label)} <span aria-hidden="true">↗</span></a>'
+    return f'<a class="button primary" href="{e(STORE_CAMPAIGN)}">{e(label)} <span aria-hidden="true">↗</span></a>'
 
 
 def fragment(name):

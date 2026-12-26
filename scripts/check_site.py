@@ -6,7 +6,7 @@ from urllib.parse import urljoin, urlsplit, unquote
 import json
 import re
 import xml.etree.ElementTree as ET
-from build_site import ROOT, BASE, SITE, PAGES, LANG_ROUTES, LEGACY, RELEASE, COMPARISONS, COMPARISON_ARTICLES, build, fingerprint
+from build_site import ROOT, BASE, SITE, PAGES, LANG_ROUTES, LEGACY, RELEASE, COMPARISONS, COMPARISON_ARTICLES, STORE_CAMPAIGN, build, fingerprint
 
 
 class Page(HTMLParser):
@@ -127,6 +127,8 @@ def check():
             if node["@type"]=="MobileApplication":
                 assert node["softwareVersion"]==RELEASE and node["offers"]["price"]==0
                 assert node["sameAs"]=="https://apps.apple.com/app/id6828201465"
+        if info["kind"] in {"landing","article","comparison"}:
+            assert STORE_CAMPAIGN in page.links,(name,"website campaign CTA missing")
         if info["kind"]=="comparison":
             assert page.counts["table"]==1 and page.counts["caption"]==1,(name,"comparison table")
             assert all(len(row)==len(info["columns"])+1 for row in info["rows"]),(name,"matrix width")
