@@ -289,10 +289,10 @@
     "route": "privacy/",
     "lang": "en",
     "title": "Privacy Policy — Kinest",
-    "description": "Read the Kinest Privacy Policy: how local video files, subtitles, playback history and support email information are handled on iPhone and iPad.",
+    "description": "Read the Kinest Privacy Policy: local video playback, optional online movie and TV metadata, subtitles, playback history and support.",
     "og_description": "Read how Kinest protects your privacy while playing local videos on iPhone and iPad.",
     "image": "assets/kinest-ad-free-social.jpg",
-    "lastmod": "2026-12-26",
+    "lastmod": "2026-12-31",
     "kind": "privacy",
     "toc": [
       {
