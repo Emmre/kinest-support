@@ -8,7 +8,7 @@
     "heading": "Video player comparisons",
     "kind": "comparisons",
     "image": "assets/kinest-ad-free-social.jpg",
-    "lastmod": "2026-12-27"
+    "lastmod": "2027-01-01"
   },
   "articles": {
     "kinest-vs-vlc": {
@@ -23,7 +23,7 @@
       "image_alt": "Kinest local video library showing the actual folder and video interface",
       "image_width": 667,
       "image_height": 1450,
-      "lastmod": "2026-12-27",
+      "lastmod": "2027-01-01",
       "published": "2026-12-27",
       "tag": "VLC alternative",
       "lead": "Both Kinest and VLC are free choices for watching your own videos. Kinest focuses on a tidy local library and uncomplicated playback; VLC is the more versatile choice for unusual media formats and network sources.",
@@ -39,7 +39,7 @@
         ],
         [
           "File types",
-          "Compatible MP4, MOV and M4V",
+          "Compatible MKV, MP4, MOV, M4V; device and codec dependent",
           "Broad media format and codec support, including MKV"
         ],
         [
@@ -59,18 +59,18 @@
         ],
         [
           "Playback",
-          "Resume, visible unfinished progress, speed and sleep timer",
+          "Resume, speed, timer, Picture in Picture and chapters",
           "Playback history, speed control and advanced playback options"
         ]
       ],
       "sections": [
         [
           "Choose Kinest for an existing folder library",
-          "If your videos are already compatible MP4, MOV or M4V files, Kinest lets you open one from Files or add a folder without rebuilding your organization. Use recursive filename search, watch filters and visible progress to find the next lesson or episode. Its free playback features do not depend on a Kinest account."
+          "If your videos are already compatible MKV, MP4, MOV or M4V files, Kinest lets you open one from Files or add a folder without rebuilding your organization. Use recursive filename search, watch filters and visible progress to find the next lesson or episode. Its free playback features do not depend on a Kinest account."
         ],
         [
           "Choose VLC for more file types or network playback",
-          "VLC is a sensible first choice for a mixed collection with files that native iOS playback cannot handle, or for watching over a local media server. It supports more media types and advanced subtitle formats. Kinest does not claim MKV, AVI, WebM or network-streaming compatibility."
+          "VLC is a sensible first choice for a mixed collection with files that native iOS playback cannot handle, or for watching over a local media server. It supports more media types and advanced subtitle formats. Kinest supports compatible MKV files, but VLC covers more codecs, AVI, WebM and dedicated network sources."
         ],
         [
           "Can I use both?",
@@ -100,7 +100,7 @@
       "image_alt": "Kinest local video library showing the actual folder and video interface",
       "image_width": 667,
       "image_height": 1450,
-      "lastmod": "2026-12-27",
+      "lastmod": "2027-01-01",
       "published": "2026-12-27",
       "tag": "Infuse alternative",
       "lead": "Kinest is a fully free local video player without ads or a subscription. Infuse offers a polished multi-device media library, with a free tier and optional paid Pro upgrades for additional formats and features.",
@@ -116,12 +116,12 @@
         ],
         [
           "Library",
-          "Existing local file and folder hierarchy",
+          "Local folders, playlists and Movies & TV with optional metadata",
           "Metadata, artwork and media library organization"
         ],
         [
           "File types",
-          "Compatible MP4, MOV, M4V",
+          "Compatible MKV, MP4, MOV, M4V; device and codec dependent",
           "Broad supported formats; additional formats require Pro"
         ],
         [
@@ -143,7 +143,7 @@
       "sections": [
         [
           "Choose Kinest if local files are the whole job",
-          "For saved videos, classes, lectures or recordings, a folder and filename may be more useful than movie metadata. Kinest keeps the existing structure, adds within-folder and recursive search, and shows unfinished playback directly in the list. There are no premium unlocks for those features."
+          "For saved videos, classes, lectures or recordings, a folder and filename may be more useful than movie metadata. Kinest keeps the existing structure, adds within-folder and recursive search, and shows unfinished playback directly in the list. There are no premium unlocks for those features. Kinest also offers playlists and movie or TV details with manual editing or optional Trakt lookup."
         ],
         [
           "Choose Infuse for a curated media library",
@@ -151,7 +151,7 @@
         ],
         [
           "What about a free Infuse alternative?",
-          "Kinest is an alternative for the local, compatible-file workflow, not a replacement for all Infuse capabilities. If you need MKV, Dolby Vision guarantees, a Plex or Jellyfin collection, or Apple TV integration, check Infuse and its current supported tiers rather than assuming every free player offers them."
+          "Kinest is an alternative for the local, compatible-file workflow, not a replacement for all Infuse capabilities. If you need broader codec compatibility, advanced HDR support, a Plex or Jellyfin collection, or Apple TV integration, check Infuse and its current supported tiers rather than assuming every free player offers them."
         ]
       ],
       "sources": [
@@ -177,7 +177,7 @@
       "image_alt": "Actual Kinest iPhone player showing a video playing offline",
       "image_width": 667,
       "image_height": 1450,
-      "lastmod": "2026-12-27",
+      "lastmod": "2027-01-01",
       "published": "2026-12-27",
       "tag": "No ads",
       "lead": "An ad-free video player should let you watch your own files without interruptions. Kinest, VLC and reproduko are free options with different strengths. Start with your file formats, whether you need network playback, and whether you want a simple folder-first library.",
@@ -195,13 +195,13 @@
         ],
         [
           "Local library",
-          "Existing folders, file search and watch progress",
+          "Local folders, playlists, Movies & TV and watch progress",
           "Local media, mixed audio/video collection",
           "Files, folders, playlists and recents"
         ],
         [
           "Formats",
-          "Apple-compatible MP4, MOV, M4V",
+          "Compatible MKV, MP4, MOV, M4V; device and codec dependent",
           "Wide format coverage",
           "MKV, MP4, MOV, AVI, WebM and more"
         ],
@@ -221,7 +221,7 @@
       "sections": [
         [
           "Kinest: focused on local videos",
-          "Kinest needs no account, shows no ads and has no paid playback features. If your files are already compatible with native iOS playback, it offers direct Files access, folder search, playback progress and subtitle timing without a streaming catalog."
+          "Kinest needs no account, shows no ads and has no paid playback features. For compatible local MKV, MP4, MOV or M4V files, it offers direct Files access, folder search, playback progress and subtitle timing without a streaming catalog."
         ],
         [
           "VLC: flexible format support",
@@ -260,7 +260,7 @@
       "image_alt": "Kinest iPad library search with matching file results",
       "image_width": 850,
       "image_height": 1133,
-      "lastmod": "2026-12-27",
+      "lastmod": "2027-01-01",
       "published": "2026-12-27",
       "tag": "iPad library",
       "lead": "The best iPad player depends on how your files are organized. A folder of downloaded lessons has different needs from a large mixed-codec movie library or a NAS collection. Here is a practical way to choose without changing your file organization unnecessarily.",
@@ -284,7 +284,7 @@
         ],
         [
           "File compatibility",
-          "Compatible MP4, MOV, M4V",
+          "Compatible MKV, MP4, MOV, M4V; device and codec dependent",
           "Broad formats including MKV",
           "Broad format coverage; some require Pro"
         ],
@@ -308,11 +308,11 @@
         ],
         [
           "For a mixed collection of uncommon video formats",
-          "Choose VLC when many files are MKV or other formats outside Kinest’s supported containers. A file extension alone does not guarantee compatibility; the video and audio codecs also matter."
+          "Choose VLC when your MKV files use incompatible codecs or when you need other formats outside Kinest’s supported containers. A file extension alone does not guarantee compatibility; the video and audio codecs also matter."
         ],
         [
           "For a movie collection on a media server",
-          "Infuse may be a better fit if you want cover art, automatic metadata and a library spanning multiple Apple devices. It has a free tier, with optional Pro for specified additional features. Kinest has no dedicated NAS or media-server streaming client."
+          "Infuse may be a better fit if you want cover art, automatic metadata and a library spanning multiple Apple devices. It has a free tier, with optional Pro for specified additional features. Kinest has no dedicated NAS or media-server streaming client. Kinest offers optional metadata and posters for local movie and TV files, not a dedicated server or cross-device library."
         ],
         [
           "Before an offline flight or train ride",

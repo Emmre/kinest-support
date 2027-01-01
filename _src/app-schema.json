@@ -4,11 +4,11 @@
   "@id": "https://emmre.github.io/kinest-support/#kinest",
   "name": "Kinest: Offline Video Player",
   "url": "https://emmre.github.io/kinest-support/",
-  "description": "Kinest is a free, ad-free offline video player for iPhone and iPad. Play local MP4, MOV and M4V, search folders, sync SRT subtitles and resume videos. No account or subscription.",
+  "description": "Kinest is a free, ad-free offline video player for iPhone and iPad. Play local MKV, MP4, MOV and M4V, search folders, sync SRT subtitles and resume videos. No account or subscription.",
   "inLanguage": "en",
   "applicationCategory": "MultimediaApplication",
   "operatingSystem": "iOS 17.0 or later, iPadOS 17.0 or later",
-  "softwareVersion": "1.4.0",
+  "softwareVersion": "1.5.0",
   "isAccessibleForFree": true,
   "offers": {
     "@type": "Offer",
@@ -33,13 +33,17 @@
   },
   "featureList": [
     "No advertising or account",
-    "Local compatible MP4, MOV and M4V playback",
+    "Compatible local MKV, MP4, MOV and M4V playback",
     "Recursive filename search",
     "Fast scrolling and watch-state filters",
     "Playback progress and resume",
     "External SRT subtitle timing and appearance",
     "Playback speed 0.5x–2x",
     "Sleep timer",
-    "Fit, Fill and Stretch"
+    "Fit, Fill and Stretch",
+    "Custom playlists",
+    "Movies & TV organization with optional Trakt lookup or manual metadata editing",
+    "Picture in Picture and optional background audio",
+    "Chapter navigation and customizable skip intervals"
   ]
 }

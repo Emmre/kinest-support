@@ -1,12 +1,12 @@
 {
   "index": {
     "h1": "No ads.Just videos.",
-    "lead": "Kinest is a free, ad-free video player for iPhone and iPad. Watch compatible MP4, MOV and M4V files offline, search your folders, sync SRT subtitles and resume where you left off.",
+    "lead": "Kinest is a free, ad-free video player for iPhone and iPad. Watch compatible MKV, MP4, MOV and M4V files offline, search your folders, sync SRT subtitles and resume where you left off.",
     "app_store": "Download on the App Store"
   },
   "tr": {
     "h1": "Reklam yok. Sadece videoların.",
-    "lead": "Kinest, iPhone ve iPad için ücretsiz, reklamsız ve hesap gerektirmeyen bir çevrimdışı video oynatıcıdır. Uyumlu MP4, MOV ve M4V dosyalarını Dosyalar uygulamasından aç; klasörlerde ara, SRT altyazıları ekle ve kaldığın yerden devam et.",
+    "lead": "Kinest, iPhone ve iPad için ücretsiz, reklamsız ve hesap gerektirmeyen bir çevrimdışı video oynatıcıdır. Uyumlu MKV, MP4, MOV ve M4V dosyalarını Dosyalar uygulamasından aç; klasörlerde ara, SRT altyazıları ekle ve kaldığın yerden devam et.",
     "app_store": "App Store’dan indir",
     "features": [
       {
@@ -30,14 +30,22 @@
         "body": "0,5×–2× hız, geçici 2× basılı tutma, Fit/Fill/Stretch ve 15, 30, 60 dakika veya video sonunda uyku zamanlayıcısı."
       },
       {
+        "title": "Filmler, diziler ve oynatma listeleri",
+        "body": "Yerel videolarını listeler, film ve dizi koleksiyonlarıyla düzenle. Poster ve detayları elle ekle veya isteğe bağlı çevrimiçi Trakt araması yap. Kinest içerik sağlamaz."
+      },
+      {
+        "title": "Resim içinde resim ve bölümler",
+        "body": "Resim içinde resim ile izlemeye devam et veya ayarlardan arka plan sesini aç. Videodaki mevcut bölümler arasında gezin, ileri ve geri atlama sürelerini özelleştir."
+      },
+      {
         "title": "Desteklenen biçimler",
-        "body": "iOS 17 veya iPadOS 17 ve sonrası. Uyumlu MP4, MOV ve M4V; kodek desteği cihaza bağlıdır. MKV, AVI, WebM veya çevrimiçi akış desteği vaat edilmez."
+        "body": "iOS 17 veya iPadOS 17 ve sonrası. Uyumlu MKV, MP4, MOV ve M4V dosyalarını oynat; kodek ve cihaz uyumluluğu önemlidir. AVI, WebM ve ağ üzerinden akış desteklenmez."
       }
     ]
   },
   "ja": {
     "h1": "広告なし。動画を楽しもう。",
-    "lead": "KinestはiPhone・iPadでローカル動画を再生できる無料の動画プレーヤーです。広告、アカウント登録、サブスクリプションは不要。対応するMP4、MOV、M4Vを「ファイル」から開き、フォルダ検索、SRT字幕、続きからの再生を利用できます。",
+    "lead": "KinestはiPhone・iPadでローカル動画を再生できる無料の動画プレーヤーです。広告、アカウント登録、サブスクリプションは不要。対応するMKV、MP4、MOV、M4Vを「ファイル」から開き、フォルダ検索、SRT字幕、続きからの再生を利用できます。",
     "app_store": "App Storeでダウンロード",
     "features": [
       {
@@ -61,14 +69,22 @@
         "body": "0.5倍〜2倍の再生速度、一時的な2倍速、画面表示モード、15・30・60分または動画終了時のスリープタイマー。"
       },
       {
+        "title": "映画・ドラマと再生リスト",
+        "body": "ローカル動画を再生リストや映画・ドラマのコレクションに整理。ポスターや詳細を手動で編集するか、任意でTraktをオンライン検索できます。動画コンテンツは提供しません。"
+      },
+      {
+        "title": "ピクチャ・イン・ピクチャとチャプター",
+        "body": "小さなウィンドウで視聴を続けたり、設定でバックグラウンド音声を有効にしたりできます。動画に含まれるチャプターを移動し、スキップ間隔を調整できます。"
+      },
+      {
         "title": "対応形式",
-        "body": "iOS 17・iPadOS 17以降。対応MP4、MOV、M4Vの再生は端末のコーデック対応に依存します。MKV、AVI、WebM、ネットワークストリーミングは対応を保証していません。"
+        "body": "iOS 17・iPadOS 17以降。対応するMKV、MP4、MOV、M4Vを再生できます。コーデックと端末によって再生可否が異なります。AVI、WebM、ネットワークストリーミングには対応していません。"
       }
     ]
   },
   "ko": {
     "h1": "광고 없이. 내 동영상만.",
-    "lead": "Kinest는 iPhone 및 iPad에서 로컬 동영상을 재생하는 무료 앱입니다. 광고, 계정, 구독 없이 파일 앱에서 호환되는 MP4, MOV, M4V 동영상을 열고 폴더를 검색하거나 SRT 자막을 추가하고 이어서 볼 수 있습니다.",
+    "lead": "Kinest는 iPhone 및 iPad에서 로컬 동영상을 재생하는 무료 앱입니다. 광고, 계정, 구독 없이 파일 앱에서 호환되는 MKV, MP4, MOV, M4V 동영상을 열고 폴더를 검색하거나 SRT 자막을 추가하고 이어서 볼 수 있습니다.",
     "app_store": "App Store에서 다운로드",
     "features": [
       {
@@ -92,14 +108,22 @@
         "body": "0.5배~2배 속도, 길게 눌러 임시 2배속, 화면 맞춤 모드, 15·30·60분 또는 동영상 종료 시 취침 타이머를 제공합니다."
       },
       {
+        "title": "영화·드라마와 재생목록",
+        "body": "로컬 동영상을 재생목록이나 영화·드라마 컬렉션으로 정리하세요. 포스터와 정보를 직접 편집하거나 선택적으로 Trakt 온라인 검색을 이용할 수 있습니다. 동영상 콘텐츠를 제공하지 않습니다."
+      },
+      {
+        "title": "화면 속 화면과 챕터",
+        "body": "화면 속 화면으로 계속 시청하거나 설정에서 백그라운드 오디오를 켜세요. 파일에 포함된 챕터를 탐색하고 앞으로 또는 뒤로 건너뛰는 시간을 설정할 수 있습니다."
+      },
+      {
         "title": "지원 형식",
-        "body": "iOS 17 및 iPadOS 17 이상. 호환되는 MP4, MOV, M4V 파일을 재생하며 코덱 지원은 기기에 따라 다릅니다. MKV, AVI, WebM 및 네트워크 스트리밍은 지원을 보장하지 않습니다."
+        "body": "iOS 17 및 iPadOS 17 이상. 호환되는 MKV, MP4, MOV, M4V를 재생하며 기기와 코덱에 따라 재생 가능 여부가 다릅니다. AVI, WebM 및 네트워크 스트리밍은 지원하지 않습니다."
       }
     ]
   },
   "es": {
     "h1": "Sin anuncios. Solo tus vídeos.",
-    "lead": "Kinest es un reproductor gratuito de vídeos locales para iPhone y iPad, sin anuncios, cuenta ni suscripción. Abre archivos compatibles MP4, MOV y M4V desde Archivos, busca en carpetas, sincroniza subtítulos SRT y continúa donde lo dejaste.",
+    "lead": "Kinest es un reproductor gratuito de vídeos locales para iPhone y iPad, sin anuncios, cuenta ni suscripción. Abre archivos compatibles MKV, MP4, MOV y M4V desde Archivos, busca en carpetas, sincroniza subtítulos SRT y continúa donde lo dejaste.",
     "app_store": "Descargar en el App Store",
     "features": [
       {
@@ -123,14 +147,22 @@
         "body": "Velocidad de 0,5× a 2×, mantener pulsado para 2× temporal, modos de ajuste de pantalla y temporizador de 15, 30, 60 minutos o hasta el final."
       },
       {
+        "title": "Películas, series y listas",
+        "body": "Organiza tus vídeos locales en listas y colecciones de películas y series. Edita carátulas y detalles manualmente o busca información en Trakt de forma opcional. Kinest no proporciona contenido."
+      },
+      {
+        "title": "Imagen dentro de imagen y capítulos",
+        "body": "Sigue viendo vídeos en una ventana flotante o activa el audio en segundo plano en Ajustes. Navega por los capítulos disponibles y personaliza los intervalos de avance y retroceso."
+      },
+      {
         "title": "Formatos compatibles",
-        "body": "iOS 17 y iPadOS 17 o posteriores. Archivos MP4, MOV y M4V compatibles; depende de los códecs del dispositivo. No se garantiza MKV, AVI, WebM ni transmisión en red."
+        "body": "iOS 17 y iPadOS 17 o posteriores. Reproduce archivos MKV, MP4, MOV y M4V compatibles; depende del dispositivo y los códecs. No admite AVI, WebM ni streaming en red."
       }
     ]
   },
   "pt-br": {
     "h1": "Sem anúncios. Só seus vídeos.",
-    "lead": "Kinest é um player gratuito de vídeos locais para iPhone e iPad, sem anúncios, conta ou assinatura. Abra arquivos MP4, MOV e M4V compatíveis no app Arquivos, pesquise pastas, sincronize legendas SRT e continue de onde parou.",
+    "lead": "Kinest é um player gratuito de vídeos locais para iPhone e iPad, sem anúncios, conta ou assinatura. Abra arquivos MKV, MP4, MOV e M4V compatíveis no app Arquivos, pesquise pastas, sincronize legendas SRT e continue de onde parou.",
     "app_store": "Baixar na App Store",
     "features": [
       {
@@ -154,8 +186,16 @@
         "body": "Velocidade de 0,5× a 2×, mantenha pressionado para 2× temporário, modos de ajuste de tela e timer de 15, 30, 60 minutos ou até o fim do vídeo."
       },
       {
+        "title": "Filmes, séries e playlists",
+        "body": "Organize seus vídeos locais em playlists e coleções de filmes e séries. Edite pôsteres e detalhes manualmente ou faça uma busca online opcional no Trakt. O Kinest não fornece conteúdo."
+      },
+      {
+        "title": "Picture in Picture e capítulos",
+        "body": "Continue assistindo em uma janela flutuante ou ative o áudio em segundo plano nos ajustes. Navegue pelos capítulos disponíveis e personalize os intervalos de avanço e retrocesso."
+      },
+      {
         "title": "Formatos compatíveis",
-        "body": "iOS 17 e iPadOS 17 ou posteriores. MP4, MOV e M4V compatíveis; depende dos codecs do dispositivo. Não há garantia de suporte a MKV, AVI, WebM ou streaming em rede."
+        "body": "iOS 17 e iPadOS 17 ou posteriores. Reproduza MKV, MP4, MOV e M4V compatíveis; depende do dispositivo e dos codecs. Não oferece suporte a AVI, WebM ou streaming em rede."
       }
     ]
   }

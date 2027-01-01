@@ -15,7 +15,7 @@
       "name": "Which video formats can Kinest play?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Kinest supports compatible MP4, MOV and M4V video files using Apple's native media frameworks. Playback depends on the codecs supported by your iPhone or iPad. Kinest does not claim MKV, AVI or WebM support."
+        "text": "Kinest supports compatible MKV, MP4, MOV and M4V. Actual playback depends on your device and the video and audio codecs. AVI, WebM and dedicated network streaming are not supported."
       }
     },
     {
@@ -47,7 +47,7 @@
       "name": "Can I adjust external SRT subtitle timing?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Select an imported SRT track and open Player Settings > Subtitle Sync to move timing earlier or later in 0.1-second steps."
+        "text": "Yes. Select an imported SRT track and open Subtitle Sync from the player's playback menu to move timing earlier or later in 0.1-second steps."
       }
     },
     {
@@ -60,10 +60,26 @@
     },
     {
       "@type": "Question",
+      "name": "Can I organize movies and TV shows and make playlists?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Organize local files into playlists or Movies & TV collections. Edit details manually or choose an optional online Trakt lookup. Kinest does not provide streaming content or download films."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I watch in Picture in Picture or listen in the background?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Use Picture in Picture on supported devices or enable Background Audio in Settings. Navigate available chapters and customize forward and backward skip intervals."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Does Kinest collect my videos or playback history?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No account is required. Videos, imported subtitles, playback history and preferences are not uploaded to a Kinest server. See the privacy policy."
+        "text": "No Kinest account is required. Your videos, imported subtitles and playback history are not uploaded to a Kinest server. Optional movie and TV metadata lookup sends search information directly to Trakt. See the privacy policy."
       }
     }
   ]

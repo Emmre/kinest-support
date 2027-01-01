@@ -154,12 +154,13 @@ def landing(key, page):
     l = LOCALES[key]
     heading = '<span>Your videos.</span><span>Zero ads.</span>' if key == "index" else e(l["h1"])
     lead = ("Watch your own files offline with Kinest, the free ad-free video player for iPhone and iPad. "
-            "Search folders, keep track of playback and bring your own subtitles.") if key == "index" else l["lead"]
+            "Play compatible MKV and MP4 files, organize your library and bring your own subtitles.") if key == "index" else l["lead"]
     label = l["app_store"]
     if key == "index":
         features = ('<section class="feature-summary" aria-labelledby="feature-summary"><h2 id="feature-summary">Made for your own files</h2>'
-                    '<p>Open compatible MP4, MOV and M4V files directly from Files, search folders and subfolders, fast-scroll large libraries and filter by watch status. '
-                    'Resume local videos, adjust external SRT subtitles, change playback speed and use a sleep timer. '
+                    '<p>Open compatible MKV, MP4, MOV and M4V files directly from Files, search folders and subfolders, fast-scroll large libraries and filter by watch status. '
+                    'Resume local videos, adjust external SRT subtitles, change playback speed and use a sleep timer.</p>'
+                    '<p>Make playlists or organize your movies and TV shows with posters and details. Metadata is edited manually or looked up online at your request through Trakt; Kinest does not provide streaming content. Watch in Picture in Picture, enable background audio, navigate available chapters and customize skip intervals.</p><p>'
                     'Kinest requires iOS or iPadOS 17 or later. Cloud providers may need an internet connection to retrieve files; compatibility depends on the device and codecs.</p></section>')
         features += fragment("index-faq.html")
     else:

@@ -22,8 +22,8 @@ Prioritize discoverable factual HTML, navigable topic pages, accurate product me
 
 ## Target user questions
 
-- Free ad-free offline video player for iPhone or iPad (no MKV claim).
-- How to play local MP4 or MOV files from Files on iPhone.
+- Free ad-free offline video player for iPhone or iPad (compatible MKV, MP4, MOV and M4V; codec/device caveat).
+- How to play compatible local MKV, MP4, MOV or M4V files from Files on iPhone.
 - How to add or sync external SRT subtitles on iPad.
 - How to search across subfolders and fast-scroll a large iPad video library.
 - How to see unfinished videos and resume playback.

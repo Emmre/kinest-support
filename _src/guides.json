@@ -9,9 +9,9 @@
   {
     "key": "local-video-files",
     "route": "guides/local-video-files/",
-    "title": "Open MP4, MOV & M4V",
+    "title": "Open MKV, MP4, MOV & M4V",
     "description": "Work directly with compatible files in the Files app.",
-    "heading": "How to play MP4, MOV and M4V files from Files on iPhone"
+    "heading": "How to play MKV, MP4, MOV and M4V files from Files on iPhone"
   },
   {
     "key": "resume-video-playback",

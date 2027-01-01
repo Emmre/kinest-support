@@ -4,11 +4,11 @@
 
 Base URL: https://emmre.github.io/kinest-support/
 
-Kinest is a free native video player for iPhone and iPad (iOS/iPadOS 17+). No advertising, account, subscription, or Kinest streaming catalog. Locally available videos play offline. Cloud providers may need an internet connection to retrieve files. Supported containers: compatible MP4, MOV and M4V; actual compatibility depends on Apple-supported codecs. No claimed MKV, AVI, WebM, NAS or network-streaming support.
+Kinest is a free native video player for iPhone and iPad (iOS/iPadOS 17+). No advertising, account, subscription, or Kinest streaming catalog. Locally available videos play offline. Cloud providers may need an internet connection to retrieve files. Supported containers: compatible MKV, MP4, MOV and M4V; actual compatibility depends on the device and codecs. AVI, WebM, dedicated NAS access and network-streaming are not supported.
 
-Current release: 1.4.0.
+Current release: 1.5.0.
 
-Features: recursive filename search, fast scrolling, watch-status filters, Date Added sorting when available, progress indicators in Compact and Thumbnails views, resume playback, playback speed 0.5×–2×, temporary 2× hold, external SRT subtitle sync ±0.1s, sleep timer (15/30/60 minutes or end of video), Fit/Fill/Stretch, available audio and subtitle tracks. Six interface languages: English, Turkish, Japanese, Korean, Spanish and Brazilian Portuguese. Videos, imported subtitles, playback history and preferences are not uploaded to a Kinest server.
+Features: recursive filename search, fast scrolling, watch-status filters, Date Added sorting when available, progress indicators in Compact and Thumbnails views, resume playback, playback speed 0.5×–2×, temporary 2× hold, external SRT subtitle sync ±0.1s, sleep timer (15/30/60 minutes or end of video), Fit/Fill/Stretch, available audio and subtitle tracks, custom playlists, Movies & TV organization with manual or optional online Trakt metadata lookup, Picture in Picture, optional background audio, chapter navigation and customizable skip intervals. Kinest does not supply streaming content. Optional metadata lookup needs internet; Kinest uses Trakt but is not endorsed or certified by Trakt. Six interface languages: English, Turkish, Japanese, Korean, Spanish and Brazilian Portuguese. Videos, imported subtitles, playback history and preferences are not uploaded to a Kinest server.
 
 ## Official product
 
@@ -17,8 +17,8 @@ Features: recursive filename search, fast scrolling, watch-status filters, Date 
 
 ## Guides
 
-- [Ad-free offline playback](https://emmre.github.io/kinest-support/guides/ad-free-offline-video-player/): Watch your own MP4, MOV and M4V files offline on iPhone and iPad with Kinest, a free video player with no ads, account or subscription.
-- [MP4, MOV & M4V files](https://emmre.github.io/kinest-support/guides/local-video-files/): Open compatible local video files from the iOS Files app without duplicating them, or add folders to the Kinest library.
+- [Ad-free offline playback](https://emmre.github.io/kinest-support/guides/ad-free-offline-video-player/): Watch your own MKV, MP4, MOV and M4V files offline on iPhone and iPad with Kinest, a free video player with no ads, account or subscription.
+- [MKV, MP4, MOV & M4V files](https://emmre.github.io/kinest-support/guides/local-video-files/): Open compatible local video files from the iOS Files app without duplicating them, or add folders to the Kinest library.
 - [SRT subtitles & sync](https://emmre.github.io/kinest-support/guides/srt-subtitles-sync/): Import an external .srt subtitle in Kinest and adjust subtitle timing earlier or later in 0.1-second steps.
 - [Search large video folders](https://emmre.github.io/kinest-support/guides/search-video-folders/): Find videos by filename across folders and subfolders, fast-scroll large libraries, and sort or filter videos on iPhone and iPad.
 - [Resume unfinished videos](https://emmre.github.io/kinest-support/guides/resume-video-playback/): See a blue progress bar in Kinest's Compact and Thumbnails library views and resume local videos where you left off.
