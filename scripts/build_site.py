@@ -51,6 +51,9 @@ def absolute(route=""):
 
 
 def asset(path):
+    # Keep existing asset URLs valid; use content hashes so updated captures bypass browser cache.
+    if Path(path).suffix.lower() in {".webp", ".jpg", ".png"}:
+        return href(path) + "?v=" + fingerprint(path)
     return href(path)
 
 
@@ -354,7 +357,7 @@ def schema_for(key, page):
 def metadata(key, page):
     title, desc, og_desc = map(e,(page["title"],page["description"],page["og_description"]))
     url = e(absolute(page["route"]))
-    image = e(absolute(page["image"]))
+    image = e(ORIGIN + asset(page["image"]))
     out = [
         f'<meta name="description" content="{desc}">',
         '<meta name="robots" content="index,follow,max-image-preview:large">',
